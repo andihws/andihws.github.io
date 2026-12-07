@@ -1,0 +1,27 @@
+,WorkID,Title,LongTitle,Date,GenreType,Notes,Source,TotalWords,TotalParagraphs
+0,12night,Twelfth Night,~Twelfth Night, Or What You Will~,1599,c,,Moby,19837,1031
+1,allswell,All's Well That Ends Well,All's Well That Ends Well,1602,c,,Moby,22997,1025
+2,antonycleo,Antony and Cleopatra,Antony and Cleopatra,1606,t,,Moby,24905,1344
+3,asyoulikeit,As You Like It,As You Like It,1599,c,,Gutenberg,21690,872
+4,comedyerrors,Comedy of Errors,The Comedy of Errors,1589,c,,Moby,14692,661
+5,coriolanus,Coriolanus,Coriolanus,1607,t,,Moby,27577,1226
+6,cymbeline,Cymbeline,~Cymbeline, King of Britain~,1609,h,,Moby,27565,971
+7,hamlet,Hamlet,~Tragedy of Hamlet, Prince of Denmark, The~,1600,t,,Gutenberg,30558,1275
+15,juliuscaesar,Julius Caesar,The Tragedy of Julius Caesar,1599,t,,Moby,19703,888
+17,kinglear,King Lear,The Tragedy of King Lear,1605,t,,Gutenberg,26119,1177
+19,loveslabours,Love's Labour's Lost,Love's Labour's Lost,1594,c,,Moby,21450,1120
+20,macbeth,Macbeth,The Tragedy of Macbeth,1605,t,,Moby,17121,758
+21,measure,Measure for Measure,Measure for Measure,1604,c,,Moby,21773,980
+22,merchantvenice,Merchant of Venice,~Merchant of Venice, The~,1596,c,,Moby,21291,718
+23,merrywives,Merry Wives of Windsor,~Merry Wives of Windsor, The~,1600,c,,Moby,21845,1161
+24,midsummer,Midsummer Night's Dream,A Midsummer Night's Dream,1595,c,,Moby,16511,603
+25,muchado,Much Ado about Nothing,Much Ado about Nothing,1598,c,,Moby,21157,1059
+26,othello,Othello,~The Tragedy of Othello, Moor of Venice~,1604,t,,Moby,26450,1308
+33,romeojuliet,Romeo and Juliet,The Tragedy of Romeo and Juliet,1594,t,,Moby,24553,989
+35,tamingshrew,Taming of the Shrew,The Taming of the Shrew,1593,c,,Gutenberg,21055,965
+36,tempest,Tempest,The Tempest,1611,c,,Moby,16628,698
+37,timonathens,Timon of Athens,The Tragedy of Timon of Athens,1607,t,,Moby,18206,865
+38,titus,Titus Andronicus,Titus Andronicus,1593,t,,Moby,20710,654
+39,troilus,Troilus and Cressida,Troilus and Cressida,1601,t,,Moby,26089,1295
+40,twogents,Two Gentlemen of Verona,Two Gentlemen of Verona,1594,c,,Moby,17129,943
+42,winterstale,The Winter's Tale,The Winter's Tale,1610,c,,Moby,24914,812

@@ -1,0 +1,526 @@
+,WorkID,ChapterID,~Section~~~,Chapter,Description
+0,12night,18704,1,1,DUKE ORSINO&#8217;s palace.
+1,12night,18705,1,2,The sea-coast.
+2,12night,18706,1,3,OLIVIA&#8217;S house.
+3,12night,18707,1,4,DUKE ORSINO&#8217;s palace.
+4,12night,18708,1,5,OLIVIA&#8217;S house.
+5,12night,18709,2,1,The sea-coast.
+6,12night,18710,2,2,A street.
+7,12night,18711,2,3,OLIVIA&#8217;s house.
+8,12night,18712,2,4,DUKE ORSINO&#8217;s palace.
+9,12night,18713,2,5,OLIVIA&#8217;s garden.
+10,12night,18714,3,1,OLIVIA&#8217;s garden.
+11,12night,18715,3,2,OLIVIA&#8217;s house.
+12,12night,18716,3,3,A street.
+13,12night,18717,3,4,OLIVIA&#8217;s garden.
+14,12night,18718,4,1,Before OLIVIA&#8217;s house.
+15,12night,18719,4,2,OLIVIA&#8217;s house.
+16,12night,18720,4,3,OLIVIA&#8217;s garden.
+17,12night,18721,5,1,Before OLIVIA&#8217;s house.
+18,allswell,18722,1,1,Rousillon. The COUNT&#8217;s palace.
+19,allswell,18723,1,2,Paris. The KING&#8217;s palace.
+20,allswell,18724,1,3,Rousillon. The COUNT&#8217;s palace.
+21,allswell,18725,2,1,Paris. The KING&#8217;s palace.
+22,allswell,18726,2,2,Rousillon. The COUNT&#8217;s palace.
+23,allswell,18727,2,3,Paris. The KING&#8217;s palace.
+24,allswell,18728,2,4,Paris. The KING&#8217;s palace.
+25,allswell,18729,2,5,Paris. The KING&#8217;s palace.
+26,allswell,18730,3,1,Florence. The DUKE&#8217;s palace.
+27,allswell,18731,3,2,Rousillon. The COUNT&#8217;s palace.
+28,allswell,18732,3,3,Florence. Before the DUKE&#8217;s palace.
+29,allswell,18733,3,4,Rousillon. The COUNT&#8217;s palace.
+30,allswell,18734,3,5,Florence. Without the walls. A tucket afar off.
+31,allswell,18735,3,6,Camp before Florence.
+32,allswell,18736,3,7,Florence. The Widow&#8217;s house.
+33,allswell,18737,4,1,Without the Florentine camp.
+34,allswell,18738,4,2,Florence. The Widow&#8217;s house.
+35,allswell,18739,4,3,The Florentine camp.
+36,allswell,18740,4,4,Florence. The Widow&#8217;s house.
+37,allswell,18741,4,5,Rousillon. The COUNT&#8217;s palace.
+38,allswell,18742,5,1,Marseilles. A street.
+39,allswell,18743,5,2,Rousillon. Before the COUNT&#8217;s palace.
+40,allswell,18744,5,3,Rousillon. The COUNT&#8217;s palace.
+41,antonycleo,18745,1,1,Alexandria. A room in CLEOPATRA&#8217;s palace.
+42,antonycleo,18746,1,2,The same. Another room.
+43,antonycleo,18747,1,3,The same. Another room.
+44,antonycleo,18748,1,4,Rome. OCTAVIUS CAESAR&#8217;s house.
+45,antonycleo,18749,1,5,Alexandria. CLEOPATRA&#8217;s palace.
+46,antonycleo,18750,2,1,Messina. POMPEY&#8217;s house.
+47,antonycleo,18751,2,2,Rome. The house of LEPIDUS.
+48,antonycleo,18752,2,3,The same. OCTAVIUS CAESAR&#8217;s house.
+49,antonycleo,18753,2,4,The same. A street.
+50,antonycleo,18754,2,5,Alexandria. CLEOPATRA&#8217;s palace.
+51,antonycleo,18755,2,6,Near Misenum.
+52,antonycleo,18756,2,7,~On board POMPEY&#8217;s galley, off Misenum.~
+53,antonycleo,18757,3,1,A plain in Syria.
+54,antonycleo,18758,3,2,Rome. An ante-chamber in OCTAVIUS CAESAR&#8217;s house.
+55,antonycleo,18759,3,3,Alexandria. CLEOPATRA&#8217;s palace.
+56,antonycleo,18760,3,4,Athens. A room in MARK ANTONY&#8217;s house.
+57,antonycleo,18761,3,5,The same. Another room.
+58,antonycleo,18762,3,6,Rome. OCTAVIUS CAESAR&#8217;s house.
+59,antonycleo,18763,3,7,Near Actium. MARK ANTONY&#8217;s camp.
+60,antonycleo,18764,3,8,A plain near Actium.
+61,antonycleo,18765,3,9,Another part of the plain.
+62,antonycleo,18766,3,10,~Another part of the plain.
+~
+63,antonycleo,18767,3,11,~Alexandria. CLEOPATRA&#8217;s palace.
+~
+64,antonycleo,18768,3,12,~Egypt. OCTAVIUS CAESAR&#8217;s camp.
+~
+65,antonycleo,18769,3,13,~Alexandria. CLEOPATRA&#8217;s palace.
+~
+66,antonycleo,18770,4,1,Before Alexandria. OCTAVIUS CAESAR&#8217;s camp.
+67,antonycleo,18771,4,2,Alexandria. CLEOPATRA&#8217;s palace.
+68,antonycleo,18772,4,3,The same. Before the palace.
+69,antonycleo,18773,4,4,The same. A room in the palace.
+70,antonycleo,18774,4,5,Alexandria. MARK ANTONY&#8217;s camp.
+71,antonycleo,18775,4,6,Alexandria. OCTAVIUS CAESAR&#8217;s camp.
+72,antonycleo,18776,4,7,Field of battle between the camps.
+73,antonycleo,18777,4,8,Under the walls of Alexandria.
+74,antonycleo,18778,4,9,OCTAVIUS CAESAR&#8217;s camp.
+75,antonycleo,18779,4,10,~Between the two camps.
+~
+76,antonycleo,18780,4,11,~Another part of the same.
+~
+77,antonycleo,18781,4,12,~Another part of the same.
+~
+78,antonycleo,18782,4,13,~Alexandria. Cleopatra&#8217;s palace.
+~
+79,antonycleo,18783,4,14,~The same. Another room.
+~
+80,antonycleo,18784,4,15,~The same. A monument.
+~
+81,antonycleo,18785,5,1,Alexandria. OCTAVIUS CAESAR&#8217;s camp.
+82,antonycleo,18786,5,2,Alexandria. A room in the monument.
+83,asyoulikeit,18787,1,1,Orchard of OLIVER&#8217;S house
+84,asyoulikeit,18788,1,2,A lawn before the DUKE&#8217;S palace
+85,asyoulikeit,18789,1,3,The DUKE&#8217;s palace
+86,asyoulikeit,18790,2,1,The Forest of Arden
+87,asyoulikeit,18791,2,2,The DUKE&#8217;S palace
+88,asyoulikeit,18792,2,3,Before OLIVER&#8217;S house
+89,asyoulikeit,18793,2,4,The Forest of Arden
+90,asyoulikeit,18794,2,5,Another part of the forest
+91,asyoulikeit,18795,2,6,The forest
+92,asyoulikeit,18796,2,7,The forest
+93,asyoulikeit,18797,3,1,The palace
+94,asyoulikeit,18798,3,2,The forest
+95,asyoulikeit,18799,3,3,The forest
+96,asyoulikeit,18800,3,4,The forest
+97,asyoulikeit,18801,3,5,Another part of the forest
+98,asyoulikeit,18802,4,1,The forest
+99,asyoulikeit,18803,4,2,The forest
+100,asyoulikeit,18804,4,3,The forest
+101,asyoulikeit,18805,5,1,The forest
+102,asyoulikeit,18806,5,2,The forest
+103,asyoulikeit,18807,5,3,The forest
+104,asyoulikeit,18808,5,4,The forest
+105,comedyerrors,18809,1,1,A hall in DUKE SOLINUS&#8217;S palace.
+106,comedyerrors,18810,1,2,The Mart.
+107,comedyerrors,18811,2,1,The house of ANTIPHOLUS of Ephesus.
+108,comedyerrors,18812,2,2,A public place.
+109,comedyerrors,18813,3,1,Before the house of ANTIPHOLUS of Ephesus.
+110,comedyerrors,18814,3,2,The same.
+111,comedyerrors,18815,4,1,A public place.
+112,comedyerrors,18816,4,2,The house of ANTIPHOLUS of Ephesus.
+113,comedyerrors,18817,4,3,A public place.
+114,comedyerrors,18818,4,4,A street.
+115,comedyerrors,18819,5,1,A street before a Priory.
+116,coriolanus,18820,1,1,Rome. A street.
+117,coriolanus,18821,1,2,Corioli. The Senate-house.
+118,coriolanus,18822,1,3,Rome. A room in CORIOLANUS&#8217; house.
+119,coriolanus,18823,1,4,Before Corioli.
+120,coriolanus,18824,1,5,Corioli. A street.
+121,coriolanus,18825,1,6,Near the camp of Cominius.
+122,coriolanus,18826,1,7,The gates of Corioli.
+123,coriolanus,18827,1,8,A field of battle.
+124,coriolanus,18828,1,9,The Roman camp.
+125,coriolanus,18829,1,10,~The camp of the Volsces.
+~
+126,coriolanus,18830,2,1,Rome. A public place.
+127,coriolanus,18831,2,2,The same. The Capitol.
+128,coriolanus,18832,2,3,The same. The Forum.
+129,coriolanus,18833,3,1,Rome. A street.
+130,coriolanus,18834,3,2,A room in CORIOLANUS&#8217;S house.
+131,coriolanus,18835,3,3,The same. The Forum.
+132,coriolanus,18836,4,2,The same. A street near the gate.
+133,coriolanus,18837,4,3,A highway between Rome and Antium.
+134,coriolanus,18838,4,4,Antium. Before Aufidius&#8217;s house.
+135,coriolanus,18839,4,5,The same. A hall in Aufidius&#8217;s house.
+136,coriolanus,18840,4,6,Rome. A public place.
+137,coriolanus,18841,4,7,~A camp, at a small distance from Rome.~
+138,coriolanus,18842,5,1,Rome. A public place.
+139,coriolanus,18843,5,2,Entrance of the Volscian camp before Rome.
+140,coriolanus,18844,5,3,The tent of Coriolanus.
+141,coriolanus,18845,5,4,Rome. A public place.
+142,coriolanus,18846,5,5,The same. A street near the gate.
+143,coriolanus,18847,5,6,Antium. A public place.
+144,cymbeline,18848,1,1,Britain. The garden of Cymbeline&#8217;s palace.
+145,cymbeline,18849,1,2,The same. A public place.
+146,cymbeline,18850,1,3,A room in Cymbeline&#8217;s palace.
+147,cymbeline,18851,1,4,Rome. Philario&#8217;s house.
+148,cymbeline,18852,1,5,Britain. A room in Cymbeline&#8217;s palace.
+149,cymbeline,18853,1,6,The same. Another room in the palace.
+150,cymbeline,18854,2,1,Britain. Before Cymbeline&#8217;s palace.
+151,cymbeline,18855,2,2,Imogen&#8217;s bedchamber in Cymbeline&#8217;s palace:
+152,cymbeline,18856,2,3,An ante-chamber adjoining Imogen&#8217;s apartments.
+153,cymbeline,18857,2,4,Rome. Philario&#8217;s house.
+154,cymbeline,18858,2,5,Another room in Philario&#8217;s house.
+155,cymbeline,18859,3,1,Britain. A hall in Cymbeline&#8217;s palace.
+156,cymbeline,18860,3,2,Another room in the palace.
+157,cymbeline,18861,3,3,Wales: a mountainous country with a cave.
+158,cymbeline,18862,3,4,Country near Milford-Haven.
+159,cymbeline,18863,3,5,A room in Cymbeline&#8217;s palace.
+160,cymbeline,18864,3,6,Wales. Before the cave of Belarius.
+161,cymbeline,18865,3,7,Rome. A public place.
+162,cymbeline,18866,4,1,Wales: near the cave of Belarius.
+163,cymbeline,18867,4,2,Before the cave of Belarius.
+164,cymbeline,18868,4,3,A room in Cymbeline&#8217;s palace.
+165,cymbeline,18869,4,4,Wales: before the cave of Belarius.
+166,cymbeline,18870,5,1,Britain. The Roman camp.
+167,cymbeline,18871,5,2,Field of battle between the British and Roman camps.
+168,cymbeline,18872,5,3,Another part of the field.
+169,cymbeline,18873,5,4,A British prison.
+170,cymbeline,18874,5,5,Cymbeline&#8217;s tent.
+171,hamlet,18875,1,1,Elsinore. A platform before the Castle.
+172,hamlet,18876,1,2,Elsinore. A room of state in the Castle.
+173,hamlet,18877,1,3,Elsinore. A room in the house of Polonius.
+174,hamlet,18878,1,4,Elsinore. The platform before the Castle.
+175,hamlet,18879,1,5,Elsinore. The Castle. Another part of the fortifications.
+176,hamlet,18880,2,1,Elsinore. A room in the house of Polonius.
+177,hamlet,18881,2,2,Elsinore. A room in the Castle.
+178,hamlet,18882,3,1,Elsinore. A room in the Castle.
+179,hamlet,18883,3,2,Elsinore. hall in the Castle.
+180,hamlet,18884,3,3,A room in the Castle.
+181,hamlet,18885,3,4,The Queen&#8217;s closet.
+182,hamlet,18886,4,1,Elsinore. A room in the Castle.
+183,hamlet,18887,4,2,Elsinore. A passage in the Castle.
+184,hamlet,18888,4,3,Elsinore. A room in the Castle.
+185,hamlet,18889,4,4,Near Elsinore.
+186,hamlet,18890,4,5,Elsinore. A room in the Castle.
+187,hamlet,18891,4,6,Elsinore. Another room in the Castle.
+188,hamlet,18892,4,7,Elsinore. Another room in the Castle.
+189,hamlet,18893,5,1,Elsinore. A churchyard.
+190,hamlet,18894,5,2,Elsinore. A hall in the Castle.
+355,juliuscaesar,19059,1,1,Rome. A street.
+356,juliuscaesar,19060,1,2,A public place.
+357,juliuscaesar,19061,1,3,The same. A street.
+358,juliuscaesar,19062,2,1,Rome. BRUTUS&#8217;s orchard.
+359,juliuscaesar,19063,2,2,CAESAR&#8217;s house.
+360,juliuscaesar,19064,2,3,A street near the Capitol.
+361,juliuscaesar,19065,2,4,~Another part of the same street, before the house of BRUTUS.~
+362,juliuscaesar,19066,3,1,Rome. Before the Capitol; the Senate sitting above.
+363,juliuscaesar,19067,3,2,The Forum.
+364,juliuscaesar,19068,3,3,A street.
+365,juliuscaesar,19069,4,1,A house in Rome.
+366,juliuscaesar,19070,4,2,Camp near Sardis. Before BRUTUS&#8217;s tent.
+367,juliuscaesar,19071,4,3,Brutus&#8217;s tent.
+368,juliuscaesar,19072,5,1,The plains of Philippi.
+369,juliuscaesar,19073,5,2,The same. The field of battle.
+370,juliuscaesar,19074,5,3,Another part of the field.
+371,juliuscaesar,19075,5,4,Another part of the field.
+372,juliuscaesar,19076,5,5,Another part of the field.
+389,kinglear,19093,1,1,King Lear&#8217;s Palace.
+390,kinglear,19094,1,2,The Earl of Gloucester&#8217;s Castle.
+391,kinglear,19095,1,3,The Duke of Albany&#8217;s Palace.
+392,kinglear,19096,1,4,~The Duke of Albany&#8217;s Palace. Enter Kent, [disguised].~
+393,kinglear,19097,1,5,~Court before the Duke of Albany&#8217;s Palace. Enter Lear, Kent, and Fool.~
+394,kinglear,19098,2,1,A court within the Castle of the Earl of Gloucester.
+395,kinglear,19099,2,2,~Before Gloucester&#8217;s Castle. Enter Kent and [Oswald the] Steward, severally.~
+396,kinglear,19100,2,3,The open country.
+397,kinglear,19101,2,4,Before Gloucester&#8217;s Castle; Kent in the stocks.
+398,kinglear,19102,3,1,A heath. Storm still.
+399,kinglear,19103,3,2,Another part of the heath. Storm still.
+400,kinglear,19104,3,3,Gloucester&#8217;s Castle.
+401,kinglear,19105,3,4,The heath. Before a hovel. Storm still.
+402,kinglear,19106,3,5,Gloucester&#8217;s Castle.
+403,kinglear,19107,3,6,A farmhouse near Gloucester&#8217;s Castle.
+404,kinglear,19108,3,7,~Gloucester&#8217;s Castle. Enter Cornwall, Regan, Goneril, [Edmund the] Bastard, and Servants.~
+405,kinglear,19109,4,1,The heath.
+406,kinglear,19110,4,2,Before the Duke of Albany&#8217;s Palace.
+407,kinglear,19111,4,3,The French camp near Dover.
+408,kinglear,19112,4,4,The French camp.
+409,kinglear,19113,4,5,Gloucester&#8217;s Castle.
+410,kinglear,19114,4,6,~The country near Dover. Enter Gloucester, and Edgar [like a Peasant].~
+411,kinglear,19115,4,7,A tent in the French camp.
+412,kinglear,19116,5,1,The British camp near Dover.
+413,kinglear,19117,5,2,A field between the two camps. Alarum within.
+414,kinglear,19118,5,3,~The British camp, near Dover.~
+416,loveslabours,19120,1,1,The king of Navarre&#8217;s park.
+417,loveslabours,19121,1,2,The same.
+418,loveslabours,19122,2,1,The same.
+419,loveslabours,19123,3,1,The same.
+420,loveslabours,19124,4,1,The same.
+421,loveslabours,19125,4,2,The same.
+422,loveslabours,19126,4,3,The same.
+423,loveslabours,19127,5,1,The same.
+424,loveslabours,19128,5,2,The same.
+425,macbeth,19129,1,1,A desert place.
+426,macbeth,19130,1,2,A camp near Forres.
+427,macbeth,19131,1,3,A heath near Forres.
+428,macbeth,19132,1,4,Forres. The palace.
+429,macbeth,19133,1,5,Inverness. Macbeth&#8217;s castle.
+430,macbeth,19134,1,6,Before Macbeth&#8217;s castle.
+431,macbeth,19135,1,7,Macbeth&#8217;s castle.
+432,macbeth,19136,2,1,Court of Macbeth&#8217;s castle.
+433,macbeth,19137,2,2,The same.
+434,macbeth,19138,2,3,The same.
+435,macbeth,19139,2,4,Outside Macbeth&#8217;s castle.
+436,macbeth,19140,3,1,Forres. The palace.
+437,macbeth,19141,3,2,The palace.
+438,macbeth,19142,3,3,A park near the palace.
+439,macbeth,19143,3,4,The same. Hall in the palace.
+440,macbeth,19144,3,5,A Heath.
+441,macbeth,19145,3,6,Forres. The palace.
+442,macbeth,19146,4,1,~A cavern. In the middle, a boiling cauldron.~
+443,macbeth,19147,4,2,Fife. Macduff&#8217;s castle.
+444,macbeth,19148,4,3,England. Before the King&#8217;s palace.
+445,macbeth,19149,5,1,Dunsinane. Ante-room in the castle.
+446,macbeth,19150,5,2,The country near Dunsinane.
+447,macbeth,19151,5,3,Dunsinane. A room in the castle.
+448,macbeth,19152,5,4,Country near Birnam wood.
+449,macbeth,19153,5,5,Dunsinane. Within the castle.
+450,macbeth,19154,5,6,Dunsinane. Before the castle.
+451,macbeth,19155,5,7,Another part of the field.
+452,macbeth,19156,5,8,Another part of the field.
+453,measure,19157,1,1,An apartment in the DUKE&#8217;S palace.
+454,measure,19158,1,2,A Street.
+455,measure,19159,1,3,A monastery.
+456,measure,19160,1,4,A nunnery.
+457,measure,19161,2,1,A hall In ANGELO&#8217;s house.
+458,measure,19162,2,2,Another room in the same.
+459,measure,19163,2,3,A room in a prison.
+460,measure,19164,2,4,A room in ANGELO&#8217;s house.
+461,measure,19165,3,1,A room in the prison.
+462,measure,19166,3,2,The street before the prison.
+463,measure,19167,4,1,The moated grange at ST. LUKE&#8217;s.
+464,measure,19168,4,2,A room in the prison.
+465,measure,19169,4,3,Another room in the same.
+466,measure,19170,4,4,A room in ANGELO&#8217;s house.
+467,measure,19171,4,5,Fields without the town.
+468,measure,19172,4,6,Street near the city gate.
+469,measure,19173,5,1,The city gate.
+470,merchantvenice,19174,1,1,Venice. A street.
+471,merchantvenice,19175,1,2,Belmont. A room in PORTIA&#8217;S house.
+472,merchantvenice,19176,1,3,Venice. A public place.
+473,merchantvenice,19177,2,1,Belmont. A room in PORTIA&#8217;S house.
+474,merchantvenice,19178,2,2,Venice. A street.
+475,merchantvenice,19179,2,3,The same. A room in SHYLOCK&#8217;S house.
+476,merchantvenice,19180,2,4,The same. A street.
+477,merchantvenice,19181,2,5,The same. Before SHYLOCK&#8217;S house.
+478,merchantvenice,19182,2,6,The same.
+479,merchantvenice,19183,2,7,Belmont. A room in PORTIA&#8217;S house.
+480,merchantvenice,19184,2,8,Venice. A street.
+481,merchantvenice,19185,2,9,Belmont. A room in PORTIA&#8217;S house.
+482,merchantvenice,19186,3,1,Venice. A street.
+483,merchantvenice,19187,3,2,Belmont. A room in PORTIA&#8217;S house.
+484,merchantvenice,19188,3,3,Venice. A street.
+485,merchantvenice,19189,3,4,Belmont. A room in PORTIA&#8217;S house.
+486,merchantvenice,19190,3,5,The same. A garden.
+487,merchantvenice,19191,4,1,Venice. A court of justice.
+488,merchantvenice,19192,4,2,The same. A street.
+489,merchantvenice,19193,5,1,Belmont. Avenue to PORTIA&#8217;S house.
+490,merrywives,19194,1,1,Windsor. Before PAGE&#8217;s house.
+491,merrywives,19195,1,2,The same.
+492,merrywives,19196,1,3,A room in the Garter Inn.
+493,merrywives,19197,1,4,A room in DOCTOR CAIUS&#8217; house.
+494,merrywives,19198,2,1,Before PAGE&#8217;S house.
+495,merrywives,19199,2,2,A room in the Garter Inn.
+496,merrywives,19200,2,3,A field near Windsor.
+497,merrywives,19201,3,1,A field near Frogmore.
+498,merrywives,19202,3,2,A street.
+499,merrywives,19203,3,3,A room in FORD&#8217;S house.
+500,merrywives,19204,3,4,A room in PAGE&#8217;S house.
+501,merrywives,19205,3,5,A room in the Garter Inn.
+502,merrywives,19206,4,1,A street.
+503,merrywives,19207,4,2,A room in FORD&#8217;S house.
+504,merrywives,19208,4,3,A room in the Garter Inn.
+505,merrywives,19209,4,4,A room in FORD&#8217;S house.
+506,merrywives,19210,4,5,A room in the Garter Inn.
+507,merrywives,19211,4,6,Another room in the Garter Inn.
+508,merrywives,19212,5,1,A room in the Garter Inn.
+509,merrywives,19213,5,2,Windsor Park.
+510,merrywives,19214,5,3,A street leading to the Park.
+511,merrywives,19215,5,4,Windsor Park.
+512,merrywives,19216,5,5,Another part of the Park.
+513,midsummer,19217,1,1,Athens. The palace of THESEUS.
+514,midsummer,19218,1,2,Athens. QUINCE&#8217;S house.
+515,midsummer,19219,2,1,A wood near Athens.
+516,midsummer,19220,2,2,Another part of the wood.
+517,midsummer,19221,3,1,The wood. TITANIA lying asleep.
+518,midsummer,19222,3,2,Another part of the wood.
+519,midsummer,19223,4,1,~The same. LYSANDER, DEMETRIUS, HELENA, and HERMIA~
+520,midsummer,19224,4,2,Athens. QUINCE&#8217;S house.
+521,midsummer,19225,5,1,Athens. The palace of THESEUS.
+522,muchado,19226,1,1,Before LEONATO&#8217;S house.
+523,muchado,19227,1,2,A room in LEONATO&#8217;s house.
+524,muchado,19228,1,3,The same.
+525,muchado,19229,2,1,A hall in LEONATO&#8217;S house.
+526,muchado,19230,2,2,The same.
+527,muchado,19231,2,3,LEONATO&#8217;S orchard.
+528,muchado,19232,3,1,LEONATO&#8217;S garden.
+529,muchado,19233,3,2,A room in LEONATO&#8217;S house
+530,muchado,19234,3,3,A street.
+531,muchado,19235,3,4,HERO&#8217;s apartment.
+532,muchado,19236,3,5,Another room in LEONATO&#8217;S house.
+533,muchado,19237,4,1,A church.
+534,muchado,19238,4,2,A prison.
+535,muchado,19239,5,1,Before LEONATO&#8217;S house.
+536,muchado,19240,5,2,LEONATO&#8217;S garden.
+537,muchado,19241,5,3,A church.
+538,muchado,19242,5,4,A room in LEONATO&#8217;S house.
+539,othello,19243,1,1,Venice. A street.
+540,othello,19244,1,2,Another street.
+541,othello,19245,1,3,A council-chamber.
+542,othello,19246,2,1,A Sea-port in Cyprus. An open place near the quay.
+543,othello,19247,2,2,A street.
+544,othello,19248,2,3,A hall in the castle.
+545,othello,19249,3,1,Before the castle.
+546,othello,19250,3,2,A room in the castle.
+547,othello,19251,3,3,The garden of the castle.
+548,othello,19252,3,4,Before the castle.
+549,othello,19253,4,1,Cyprus. Before the castle.
+550,othello,19254,4,2,A room in the castle.
+551,othello,19255,4,3,Another room in the castle.
+552,othello,19256,5,1,Cyprus. A street.
+553,othello,19257,5,2,A bedchamber in the castle: DESDEMONA in bed asleep;
+649,romeojuliet,19353,0,1,Verona: Mantua.
+650,romeojuliet,19354,1,1,Verona. A public place.
+651,romeojuliet,19355,1,2,A street.
+652,romeojuliet,19356,1,3,A room in Capulet&#8217;s house.
+653,romeojuliet,19357,1,4,A street.
+654,romeojuliet,19358,1,5,A hall in Capulet&#8217;s house.
+655,romeojuliet,19359,2,0,Prologue.
+656,romeojuliet,19360,2,1,A lane by the wall of Capulet&#8217;s orchard.
+657,romeojuliet,19361,2,2,Capulet&#8217;s orchard.
+658,romeojuliet,19362,2,3,Friar Laurence&#8217;s cell.
+659,romeojuliet,19363,2,4,A street.
+660,romeojuliet,19364,2,5,Capulet&#8217;s orchard.
+661,romeojuliet,19365,2,6,Friar Laurence&#8217;s cell.
+662,romeojuliet,19366,3,1,A public place.
+663,romeojuliet,19367,3,2,Capulet&#8217;s orchard.
+664,romeojuliet,19368,3,3,Friar Laurence&#8217;s cell.
+665,romeojuliet,19369,3,4,A room in Capulet&#8217;s house.
+666,romeojuliet,19370,3,5,Capulet&#8217;s orchard.
+667,romeojuliet,19371,4,1,Friar Laurence&#8217;s cell.
+668,romeojuliet,19372,4,2,Hall in Capulet&#8217;s house.
+669,romeojuliet,19373,4,3,Juliet&#8217;s chamber.
+670,romeojuliet,19374,4,4,Hall in Capulet&#8217;s house.
+671,romeojuliet,19375,4,5,Juliet&#8217;s chamber.
+672,romeojuliet,19376,5,1,Mantua. A street.
+673,romeojuliet,19377,5,2,Friar Laurence&#8217;s cell.
+674,romeojuliet,19378,5,3,A churchyard; in it a tomb belonging to the Capulets.
+829,tamingshrew,19533,0,1,Before an alehouse on a heath
+830,tamingshrew,19534,0,2,A bedchamber in the LORD&#8217;S house
+831,tamingshrew,19535,1,1,Padua. A public place
+832,tamingshrew,19536,1,2,Padua. Before HORTENSIO&#8217;S house
+833,tamingshrew,19537,2,1,Padua. BAPTISTA&#8217;S house
+834,tamingshrew,19538,3,1,Padua. BAPTISTA&#8217;S house
+835,tamingshrew,19539,3,2,Padua. Before BAPTISTA&#8217;So house
+836,tamingshrew,19540,4,1,PETRUCHIO&#8217;S country house
+837,tamingshrew,19541,4,2,Padua. Before BAPTISTA&#8217;S house
+838,tamingshrew,19542,4,3,PETRUCHIO&#8217;S house
+839,tamingshrew,19543,4,4,Padua. Before BAPTISTA&#8217;S house
+840,tamingshrew,19544,4,5,A public road
+841,tamingshrew,19545,5,1,Padua. Before LUCENTIO&#8217;S house
+842,tamingshrew,19546,5,2,LUCENTIO&#8217;S house
+843,tempest,19547,1,1,On a ship at sea: a tempestuous noise
+844,tempest,19548,1,2,The island. Before PROSPERO&#8217;S cell.
+845,tempest,19549,2,1,Another part of the island.
+846,tempest,19550,2,2,Another part of the island.
+847,tempest,19551,3,1,Before PROSPERO&#8217;S Cell.
+848,tempest,19552,3,2,Another part of the island.
+849,tempest,19553,3,3,Another part of the island.
+850,tempest,19554,4,1,Before PROSPERO&#8217;S cell.
+851,tempest,19555,5,1,Before PROSPERO&#8217;S cell.
+852,timonathens,19556,1,1,Athens. A hall in Timon&#8217;s house.
+853,timonathens,19557,1,2,A banqueting-room in Timon&#8217;s house.
+854,timonathens,19558,2,1,A Senator&#8217;s house.
+855,timonathens,19559,2,2,The same. A hall in Timon&#8217;s house.
+856,timonathens,19560,3,1,A room in Lucullus&#8217; house.
+857,timonathens,19561,3,2,A public place.
+858,timonathens,19562,3,3,A room in Sempronius&#8217; house.
+859,timonathens,19563,3,4,The same. A hall in Timon&#8217;s house.
+860,timonathens,19564,3,5,The same. The senate-house. The Senate sitting.
+861,timonathens,19565,3,6,The same. A banqueting-room in Timon&#8217;s house.
+862,timonathens,19566,4,1,Without the walls of Athens.
+863,timonathens,19567,4,2,Athens. A room in Timon&#8217;s house.
+864,timonathens,19568,4,3,~Woods and cave, near the seashore.~
+865,timonathens,19569,5,1,The woods. Before Timon&#8217;s cave.
+866,timonathens,19570,5,2,Before the walls of Athens.
+867,timonathens,19571,5,3,~The woods. Timon&#8217;s cave, and a rude tomb seen.~
+868,timonathens,19572,5,4,Before the walls of Athens.
+869,titus,19573,1,1,Rome. Before the Capitol.
+870,titus,19574,2,1,Rome. Before the Palace.
+871,titus,19575,2,2,A forest near Rome. Horns and cry of hounds heard.
+872,titus,19576,2,3,A lonely part of the forest.
+873,titus,19577,2,4,Another part of the forest.
+874,titus,19578,3,1,Rome. A street.
+875,titus,19579,3,2,A room in Titus&#8217;s house. A banquet set out.
+876,titus,19580,4,1,Rome. Titus&#8217;s garden.
+877,titus,19581,4,2,The same. A room in the palace.
+878,titus,19582,4,3,The same. A public place.
+879,titus,19583,4,4,The same. Before the palace.
+880,titus,19584,5,1,Plains near Rome.
+881,titus,19585,5,2,Rome. Before TITUS&#8217;s house.
+882,titus,19586,5,3,Court of TITUS&#8217;s house. A banquet set out.
+883,troilus,19587,1,0,Prologue.
+884,troilus,19588,1,1,Troy. Before Priam&#8217;s palace.
+885,troilus,19589,1,2,The Same. A street.
+886,troilus,19590,1,3,The Grecian camp. Before Agamemnon&#8217;s tent.
+887,troilus,19591,2,1,A part of the Grecian camp.
+888,troilus,19592,2,2,Troy. A room in Priam&#8217;s palace.
+889,troilus,19593,2,3,The Grecian camp. Before Achilles&#8217; tent.
+890,troilus,19594,3,1,Troy. Priam&#8217;s palace.
+891,troilus,19595,3,2,The same. Pandarus&#8217; orchard.
+892,troilus,19596,3,3,The Grecian camp. Before Achilles&#8217; tent.
+893,troilus,19597,4,1,Troy. A street.
+894,troilus,19598,4,2,The same. Court of Pandarus&#8217; house.
+895,troilus,19599,4,3,The same. Street before Pandarus&#8217; house.
+896,troilus,19600,4,4,The same. Pandarus&#8217; house.
+897,troilus,19601,4,5,The Grecian camp. Lists set out.
+898,troilus,19602,5,1,The Grecian camp. Before Achilles&#8217; tent.
+899,troilus,19603,5,2,The same. Before Calchas&#8217; tent.
+900,troilus,19604,5,3,Troy. Before Priam&#8217;s palace.
+901,troilus,19605,5,4,Plains between Troy and the Grecian camp.
+902,troilus,19606,5,5,Another part of the plains.
+903,troilus,19607,5,6,Another part of the plains.
+904,troilus,19608,5,7,Another part of the plains.
+905,troilus,19609,5,8,Another part of the plains.
+906,troilus,19610,5,9,Another part of the plains.
+907,troilus,19611,5,10,~Another part of the plains.
+~
+908,twogents,19612,1,1,Verona. An open place.
+909,twogents,19613,1,2,The same. Garden of JULIA&#8217;s house.
+910,twogents,19614,1,3,The same. ANTONIO&#8217;s house.
+911,twogents,19615,2,1,Milan. The DUKE&#8217;s palace.
+912,twogents,19616,2,2,Verona. JULIA&#8217;S house.
+913,twogents,19617,2,3,The same. A street.
+914,twogents,19618,2,4,Milan. The DUKE&#8217;s palace.
+915,twogents,19619,2,5,The same. A street.
+916,twogents,19620,2,6,The same. The DUKE&#8217;S palace.
+917,twogents,19621,2,7,Verona. JULIA&#8217;S house.
+918,twogents,19622,3,1,Milan. The DUKE&#8217;s palace.
+919,twogents,19623,3,2,The same. The DUKE&#8217;s palace.
+920,twogents,19624,4,1,The frontiers of Mantua. A forest.
+921,twogents,19625,4,2,~Milan. Outside the DUKE&#8217;s palace, under SILVIA&#8217;s chamber.~
+922,twogents,19626,4,3,The same.
+923,twogents,19627,4,4,The same.
+924,twogents,19628,5,1,Milan. An abbey.
+925,twogents,19629,5,2,The same. The DUKE&#8217;s palace.
+926,twogents,19630,5,3,The frontiers of Mantua. The forest.
+927,twogents,19631,5,4,Another part of the forest.
+930,winterstale,19634,1,1,Antechamber in LEONTES&#8217; palace.
+931,winterstale,19635,1,2,A room of state in the same.
+932,winterstale,19636,2,1,A room in LEONTES&#8217; palace.
+933,winterstale,19637,2,2,A prison.
+934,winterstale,19638,2,3,A room in LEONTES&#8217; palace.
+935,winterstale,19639,3,1,A sea-port in Sicilia.
+936,winterstale,19640,3,2,A court of Justice.
+937,winterstale,19641,3,3,Bohemia. A desert country near the sea.
+938,winterstale,19642,4,1,Chorus as Time speaks.
+939,winterstale,19643,4,2,Bohemia. The palace of POLIXENES.
+940,winterstale,19644,4,3,A road near the Shepherd&#8217;s cottage.
+941,winterstale,19645,4,4,The Shepherd&#8217;s cottage.
+942,winterstale,19646,5,1,A room in LEONTES&#8217; palace.
+943,winterstale,19647,5,2,Before LEONTES&#8217; palace.
+944,winterstale,19648,5,3,A chapel in PAULINA&#8217;S house.

@@ -1,0 +1,805 @@
+,CharID,CharName,Abbrev,Works,Description,SpeechCount
+0,1apparition-mac,First Apparition,First Apparition,macbeth,,1
+1,1citizen,First Citizen,First Citizen,romeojuliet,,3
+2,1conspirator,First Conspirator,First Conspirator,coriolanus,,3
+3,1gentleman-oth,First Gentleman,First Gentleman,othello,,1
+4,1goth,First Goth,First Goth,titus,,4
+5,1murderer,First Murderer,First Murderer,macbeth,,21
+6,1musician-oth,First Musician,First Musician,othello,,5
+7,1musician-rj,First Musician,First Musician,romeojuliet,,10
+8,1officer-oth,First Officer,First Officer,othello,,3
+9,1player-ham,First Player,1Play,hamlet,,8
+10,1senator-cor,First Senator,First Senator,coriolanus,,33
+11,1senator-oth,First Senator,First Senator,othello,A senator of Venice,8
+12,1servant-rj,First Servant,First Servant,romeojuliet,,4
+14,1soldier,First Soldier,First Soldier,coriolanus,,8
+15,1watchman-ma,First Watchman,First Watchman,muchado,,6
+16,1watchman-rj,First Watchman,First Watchman,romeojuliet,,6
+17,1witch-mac,First Witch,First Witch,macbeth,,23
+18,2apparition-mac,Second Apparition,Second Apparition,macbeth,,2
+19,2conspirator,Second Conspirator,Second Conspirator,coriolanus,,2
+20,2gentleman-oth,Second Gentleman,Second Gentleman,othello,,5
+21,2goth,Second Goth,Second Goth,titus,,1
+22,2murderer,Second Murderer,Second Murderer,macbeth,,6
+23,2musician-rj,Second Musician,Second Musician,romeojuliet,,3
+24,2patrician,Second Patrician,Second Patrician,coriolanus,,1
+25,2senator-cor,Second Senator,Second Senator,coriolanus,,10
+26,2senator-oth,Second Senator,Second Senator,othello,A senator of Venice,1
+27,2servant-rj,Second Servant,Second Servant,romeojuliet,,6
+29,2soldier,Second Soldier,Second Soldier,coriolanus,,1
+30,2watchman-ma,Second Watchman,Second Watchman,muchado,,5
+31,2watchman-rj,Second Watchman,Second Watchman,romeojuliet,,1
+32,2witch-mac,Second Witch,Second Witch,macbeth,,15
+33,3apparition-mac,Third Apparition,Third Apparition,macbeth,,1
+34,3conspirator,Third Conspirator,Third Conspirator,coriolanus,,3
+35,3gentleman-oth,Third Gentleman,Third Gentleman,othello,,4
+36,3goth,Third Goth,Third Goth,titus,,1
+37,3murderer,Third Murderer,Third Murderer,macbeth,,6
+38,3musician-rj,Third Musician,Third Musician,romeojuliet,,1
+40,3watchman-rj,Third Watchman,Third Watchman,romeojuliet,,1
+41,3witch-mac,Third Witch,Third Witch,macbeth,,13
+42,4gentleman-oth,Fourth Gentleman,Fourth Gentleman,othello,,1
+43,Aaron,Aaron,AARON,titus,~a Moor, beloved by Tamora~,57
+46,Abhorson,Abhorson,ABHORSON,measure,an executioner,13
+47,abraham-rj,Abraham,ABRAHAM,romeojuliet,Servant to Montague,5
+48,Achilles,Achilles,ACHILLES,troilus,a Greek prince,74
+49,adam-ayli,Adam,ADAM,asyoulikeit,servant to Oliver,10
+50,ADRIANA,Adriana,ADRIANA,comedyerrors,wife to Antipholus of Ephesus,79
+51,Adrian-tem,Adrian,ADRIAN,tempest,a lord,9
+52,aedile,Aedile,Aedile,coriolanus,,10
+53,AEGEON,Aegeon,AEGEON,comedyerrors,a merchant of Syracuse,17
+54,AEMILIA,Aemilia,AEMILIA,comedyerrors,~wife to Aegeon, an abbess at Ephesus~,16
+55,Aemilius,Aemilius,AEMILIUS,titus,a noble Roman,5
+56,Aeneas,Aeneas,AENEAS,troilus,one of the Trojan commanders,44
+57,Agamemnon,Agamemnon,AGAMEMNON,troilus,the Greek general,52
+58,Agrippa,Agrippa,AGRIPPA,antonycleo,friend to Caesar,28
+59,aguecheek,Sir Andrew Aguecheek,SIR ANDREW,12night,,88
+60,Ajax,Ajax,AJAX,troilus,a Greek prince,55
+61,Alarbus,Alarbus,ALARBUS,titus,son to Tamora,0
+62,Alcibiades,Alcibiades,ALCIBIADES,timonathens,an Athenian captain,39
+63,Alexander,Alexander,ALEXANDER,troilus,servant to Cressida,8
+65,Alexas,Alexas,ALEXAS,antonycleo,attendant on Cleopatra,15
+67,All-ac,All,All,antonycleo,,9
+68,all-aw,All,All,allswell,,2
+69,allcitizens,All Citizens,All Citizens,coriolanus,,1
+70,AllConspirators,All Conspirators,All Conspirators,coriolanus,,2
+71,all-cor,All,All,coriolanus,,16
+72,All-cym,All,All,cymbeline,,1
+73,AllGoths,All the Goths,All the Goths,titus,,1
+79,all-ham,All,All,hamlet,,6
+80,All-jc,All,All,juliuscaesar,,9
+82,AllLadies,All Ladies,All Ladies,timonathens,,1
+83,AllLords,All Lords,All Lords,coriolanus,,3
+84,AllLords-tim,All Lords,All Lords,timonathens,,1
+85,all-mac,All,ALL,macbeth,,13
+86,All-mnd,All,All,midsummer,,2
+87,all-mv,All,All,merchantvenice,,1
+88,all-mww,All,All,merrywives,,1
+89,all-oth,All,All,othello,,2
+90,AllPeople,All The People,All The People,coriolanus,,1
+93,AllServants-tim,All Servants,All Servants,timonathens,,7
+94,All-ta,All,All,titus,,3
+95,All-tc,All,All,troilus,,2
+96,All-tim,All,All,timonathens,,1
+97,all-ts,All,ALL,tamingshrew,,1
+98,Alonso,Alonso,ALONSO,tempest,king of Naples,40
+99,ambassador,Ambassador,Ambassador,hamlet,,1
+100,amiens,Amiens,AMIENS,asyoulikeit,lord attending on the banished Duke,10
+101,Andromache,Andromache,ANDROMACHE,troilus,wife to Hector,6
+102,ANGELO,Angelo,ANGELO,comedyerrors,a goldsmith,31
+103,Angelo-m4m,Angelo,ANGELO,measure,deputy,83
+104,angus,Angus,ANGUS,macbeth,Nobleman of Scotland,4
+106,annepage,Anne Page,ANNE PAGE,merrywives,Mistress Page's daughter,19
+108,Antenor,Antenor,ANTENOR,troilus,one of the Trojan commanders,0
+109,Antigonus,Antigonus,ANTIGONUS,winterstale,a lord of Sicilia,19
+112,ANTIPHOLUSEPHESUS,Antipholus of Ephesus,ANTIPHOLUS OF EPHESUS,comedyerrors,~twin brother of Antipholus of Syracuse, son to Aegeon and Aemilia~,76
+113,ANTIPHOLUSSYRACUSE,Antipholus of Syracuse,ANTIPHOLUS OF SYRACUSE,comedyerrors,~twin brother of Antipholus of Ephesus, son to Aegeon and Aemelia~,103
+114,antonio,Antonio,ANTONIO,muchado,Leonato's brother,23
+115,ANTONIO-12,Antonio,ANTONIO,12night,~a sea captain, friend to Sebastain~,26
+116,Antonio-mv,Antonio,ANTONIO,merchantvenice,a merchant of Venice,47
+117,Antonio-tem,Antonio,ANTONIO,tempest,~the King's brother, the usurping Duke of Milan~,57
+118,Antonio-tg,Antonio,ANTONIO,twogents,father to Proteus,11
+120,Apemantus,Apemantus,APEMANTUS,timonathens,a churlish philosopher,100
+121,apothecary,Apothecary,Apothecary,romeojuliet,,4
+122,Archidamus,Archidamus,ARCHIDAMUS,winterstale,a lord of Bohemia,7
+123,Ariel,Ariel,ARIEL,tempest,an airy spirit,45
+124,Artemidorus,Artemidorus,ARTEMIDORUS,juliuscaesar,~of Cnidos, a teacher of rhetoric.~,4
+126,Arviragus,Arviragus,ARVIRAGUS,cymbeline,~son to Cymbeline, disguised under the name of Cadwal, supposed son to Morgan~,46
+127,Attandants-ac,Attendants,Attendants,antonycleo,,1
+128,Attendant-ac,Attendant,Attendant,antonycleo,,2
+129,Attendant-cym,Attendant,Attendant,cymbeline,,1
+130,attendant-mac,Attendant,ATTENDANT,macbeth,,1
+131,audrey,Audrey,AUDREY,asyoulikeit,a country wench,12
+133,Autolycus,Autolycus,AUTOLYCUS,winterstale,a rogue,67
+135,balthasar,Balthasar,BALTHASAR,romeojuliet,Servant to Romeo,12
+136,balthasar-ma,Balthasar,BALTHASAR,muchado,Attendant on Don Pedro,11
+137,Balthasar-mv,Balthasar,BALTHASAR,merchantvenice,servant to Portia,1
+138,BALTHAZAR,Balthazar,BALTHAZAR,comedyerrors,a merchant,5
+139,Banditti,Banditti,Banditti,timonathens,,4
+140,banquo,Banquo,BANQUO,macbeth,General of the King's army,33
+141,baptista,Baptista Minola,BAPTISTA,tamingshrew,a gentleman of Padua,68
+144,bardolph-mww,Bardolph,BARDOLPH,merrywives,sharper attending on Falstaff,14
+145,Barnardine,Barnardine,BARNARDINE,measure,a dissolute prisoner,7
+146,Bassanio,Bassanio,BASSANIO,merchantvenice,~Antonio's friend, suitor likewise to Portia~,73
+148,Bassianus,Bassianus,BASSIANUS,titus,brother to Saturninus; in love with Lavinia,14
+155,beatrice,Beatrice,BEATRICE,muchado,Niece to Leonato,106
+157,Belarius,Belarius,BELARIUS,cymbeline,~a banished lord, disguised under the name of Morgan~,58
+158,belch,Sir Toby Belch,SIR TOBY BELCH,12night,uncle to Olivia,152
+159,benedick,Benedick,BENEDICK,muchado,A young lord of Padua,134
+160,benvolio,Benvolio,BENVOLIO,romeojuliet,~Nephew to Montague, and friend to Romeo~,64
+162,bernardo,Bernardo,Ber,hamlet,sentinel,19
+163,BERTRAM,Bertram,BERTRAM,allswell,Count of Rousillon,102
+165,bianca,Bianca,BIANCA,tamingshrew,,29
+166,bianca-oth,Bianca,BIANCA,othello,Mistress to Cassio,15
+168,biondello,Biondello,BIONDELLO,tamingshrew,,39
+169,Biron,Biron,BIRON,loveslabours,lord attending on the king,159
+175,Boatswain,Boatswain,Boatswain,tempest,,12
+178,borachio,Borachio,BORACHIO,muchado,Follower of Don Juan,38
+179,both-aw,Both,Both,allswell,,2
+180,bothcitizens,Both Citizens,Both Citizens,coriolanus,,1
+181,both-cor,Both,Both,coriolanus,,3
+186,Both-tim,Both,Both,timonathens,,7
+187,bothtribunes,Both Tribunes,Both Tribunes,coriolanus,,4
+188,Bottom,Bottom,BOTTOM,midsummer,a weaver,59
+191,Boyet,Boyet,BOYET,loveslabours,lord attending on the princess of France,80
+194,boy-ma,Boy,Boy,muchado,,2
+196,Boy-tc,Boy,Boy,troilus,servant to Troilus,3
+197,brabantio,Brabantio,BRABANTIO,othello,A senator of Venice,30
+200,Brutus,Brutus,BRUTUS,juliuscaesar,(Marcus Brutus),194
+203,caithness,Caithness,CAITHNESS,macbeth,Nobleman of Scotland,3
+204,Caius,Caius,CAIUS,titus,kinsman to Titus,0
+205,CaiusLucius,Caius Lucius,CAIUS LUCIUS,cymbeline,general of the Roman forces,25
+206,Calchas,Calchas,CALCHAS,troilus,~a Trojan priest, taking part with the Greeks~,4
+207,Caliban,Caliban,CALIBAN,tempest,a savage and deformed slave,50
+208,Calpurnia,Calpurnia,CALPURNIA,juliuscaesar,wife to Caesar,6
+210,Camillo,Camillo,CAMILLO,winterstale,a lord of Sicilia,72
+212,Canidius,Canidius,CANIDIUS,antonycleo,lieutenant-general to Antony,10
+214,Caphis,Caphis,CAPHIS,timonathens,servant to Timon's creditors,14
+215,Captain-ac,Captain,Captain,antonycleo,,1
+218,captain-kl,Captain,Capt,kinglear,,5
+220,captain-ta,Captain,Captain,titus,,1
+222,capulet,Capulet,CAPULET,romeojuliet,Head of the house of Capulet,51
+223,capulet2,Second Capulet,Second Capulet,romeojuliet,~An old man, cousin to Capulet~,2
+227,Casca,Casca,CASCA,juliuscaesar,a conspirator against Caesar,39
+228,Cassandra,Cassandra,CASSANDRA,troilus,~daughter to Priam, a prophetess~,13
+229,cassio,Cassio,CASSIO,othello,Othello's lieutenant,110
+230,Cassius,Cassius,CASSIUS,juliuscaesar,a conspirator against Caesar,140
+231,Cato,Young Cato,CATO,juliuscaesar,friend to Brutus,3
+232,celia,Celia,CELIA,asyoulikeit,daughter to Frederick,108
+233,Ceres,Ceres,CERES,tempest,presented by spirits,4
+236,charles-ayli,Charles,CHARLES,asyoulikeit,wrestler to Frederick,8
+238,Charmian,Charmian,CHARMIAN,antonycleo,attendant on Cleopatra,63
+242,Chiron,Chiron,CHIRON,titus,son to Tamora,30
+245,chorus-rj,Chorus,Chorus,romeojuliet,,2
+246,Chorus-tc,Chorus,Chorus,troilus,,1
+248,cicero,Cicero,Ciceronis,juliuscaesar,Senator,4
+249,Cinna,Cinna,CINNA,juliuscaesar,a conspirator against Caesar,11
+250,CinnaPoet,Cinna the Poet,CINNA THE POET,juliuscaesar,,8
+251,citizen,Citizen,Citizen,coriolanus,,3
+252,citizens,Citizens,Citizens,coriolanus,,17
+253,Citizens-jc,Citizens,Citizens,juliuscaesar,,2
+255,claudio,Claudio,CLAUDIO,muchado,A young lord of Florence,125
+256,Claudio-m4m,Claudio,CLAUDIO,measure,a young gentleman,35
+257,claudius,Claudius,King,hamlet,King of Denmark,106
+258,Claudius-jc,Claudius,CLAUDIUS,juliuscaesar,servant to Brutus,2
+259,Cleomenes,Cleomenes,CLEOMENES,winterstale,a lord of Sicilia,7
+261,Cleopatra,Cleopatra,CLEOPATRA,antonycleo,queen of Egypt,204
+263,Clerk-mv,Clerk,Clerk,merchantvenice,,1
+264,Clitus,Clitus,CLITUS,juliuscaesar,servant to Brutus,8
+265,Cloten,Cloten,CLOTEN,cymbeline,son to the Queen by a former husband,77
+266,clown1-ham,First Clown,Clown,hamlet,,34
+267,clown2-ham,Second Clown,Other,hamlet,,12
+268,Clown-ac,Clown,Clown,antonycleo,,8
+269,Clown-aw,Clown,Clown,allswell,servant to the Countess,58
+270,clown-oth,Clown,Clown,othello,Servant to Othello,14
+271,clown-ta,Clown,Clown,titus,,12
+272,Clown-wt,Clown,Clown,winterstale,son of the old Shepherd,64
+273,Cobweb,Cobweb,COBWEB,midsummer,a fairy,4
+275,cominius,Cominius,COMINIUS,coriolanus,general against the Volscians,67
+277,conrade,Conrade,CONRADE,muchado,Follower of Don Juan,23
+280,cordelia,Cordelia,Cor,kinglear,daughter to Lear,31
+281,corin,Corin,CORIN,asyoulikeit,shepherd,24
+282,coriolanus,Coriolanus,CORIOLANUS,coriolanus,previously Caius Marcius Coriolanus,189
+283,cornelius,Cornelius,Cor,hamlet,courtier,1
+284,Cornelius-cym,Cornelius,CORNELIUS,cymbeline,a physician,13
+285,Costard,Costard,COSTARD,loveslabours,a clown,83
+287,Countess-aw,Countess,COUNTESS,allswell,mother to Bertram,87
+289,Courtezan,Courtezan,Courtezan,comedyerrors,,11
+291,Cressida,Cressida,CRESSIDA,troilus,daughter to Calchas,152
+294,Cupid,Cupid,Cupid,timonathens,,1
+295,curan,Curan,Cur,kinglear,a courtier,4
+296,CURIO,Curio,CURIO,12night,gentleman attending on the Duke,4
+297,curtis,Curtis,CURTIS,tamingshrew,,20
+298,cymbeline,Cymbeline,CYMBELINE,cymbeline,king of Britain,81
+299,Dardanius,Dardanius,DARDANIUS,juliuscaesar,servant to Brutus,3
+302,Decius Brutus,Decius Brutus,DECIUS BRUTUS,juliuscaesar,a conspirator against Caesar,12
+303,Deiphobus,Deiphobus,DEIPHOBUS,troilus,~son of Priam, king of Troy~,2
+304,Demetrius,Demetrius,Demetrius,titus,son to Tamora,39
+305,Demetrius-ac,Demetrius,DEMETRIUS,antonycleo,friend to Antony,2
+306,Demetrius-mnd,Demetrius,DEMETRIUS,midsummer,in love with Hermia,48
+307,dennis,Dennis,DENNIS,asyoulikeit,shepherd,2
+309,Dercetas,Dercetas,DERCETAS,antonycleo,friend to Antony,5
+310,desdemona,Desdemona,DESDEMONA,othello,Daughter to Brabantio and wife to Othello,165
+311,DIANA,Diana,DIANA,allswell,daughter to the Widow,44
+314,Diomedes,Diomedes,DIOMEDES,antonycleo,attendant on Cleopatra,7
+315,Diomedes-tc,Diomedes,DIOMEDES,troilus,a Greek prince,54
+316,Dion,Dion,DION,winterstale,a lord of Sicilia,4
+319,doctorcaius,Doctor Caius,DOCTOR CAIUS,merrywives,a French physician,49
+320,doctor-kl,Doctor,Doct,kinglear,,8
+321,doctor-mac,Doctor,Doctor,macbeth,,20
+322,dogberry,Dogberry,DOGBERRY,muchado,A constable,52
+323,Dolabella,Dolabella,DOLABELLA,antonycleo,friend to Caesar,23
+324,DomitiusEnobarus,Domitius Enobarus,DOMITIUS ENOBARBUS,antonycleo,friend to Antony,113
+325,DonAdriano,Don Adriano de Armado,DON ADRIANO DE ARMADO,loveslabours,a fantastical Spaniard,102
+326,donalbain,Donalbain,DONALBAIN,macbeth,Son of Duncan,3
+327,donjohn,Don John,DON JOHN,muchado,The prince's bastard brother,40
+328,donpedro,Don Pedro,DON PEDRO,muchado,Prince of Arragon,135
+329,Dorcas,Dorcas,DORCAS,winterstale,a shepherdess,11
+332,DROMIOEPHESUS,Dromio of Ephesus,DROMIO OF EPHESUS,comedyerrors,~twin brother to Dromio of Syracuse, and attendant on the two Antipholuses~,63
+333,DROMIOSYRACUSE,Dromio of Syracuse,DROMIO OF SYRACUSE,comedyerrors,~twin brother to Dromio of Ephesus, and attendant on the two Antipholuses~,99
+337,Duke,Duke,DUKE,merchantvenice,of Venice,18
+338,dukealbany,Duke of Albany,Alb,kinglear,,58
+340,duke-ayli,Duke,DUKE SENIOR,asyoulikeit,living in exile,32
+343,dukeburgundy,Duke of Burgundy,Bur,kinglear,,5
+345,dukecornwall,Duke of Cornwall,Corn,kinglear,,53
+346,dukeflorence,Duke of Florence,DUKE,allswell,,6
+347,dukemilan,Duke of Milan,DUKE,twogents,father to Silvia,48
+352,dukevenice,Duke of Venice,DUKE OF VENICE,othello,,25
+353,Dull,Dull,DULL,loveslabours,a constable,15
+354,Dumain,Dumain,DUMAIN,loveslabours,lord attending on the king,54
+355,duncan,Duncan,DUNCAN,macbeth,King of Scotland,18
+357,earlkent,Earl of Kent,Kent,kinglear,,127
+366,edgar,Edgar,Edg,kinglear,son of Glouchester,98
+368,edmund,Edmund,Edm,kinglear,bastard son to Glouchester,79
+372,Egeus,Egeus,EGEUS,midsummer,father to Hermia,7
+373,Eglamour,Eglamour,EGLAMOUR,twogents,agent for Silvia in her escape,8
+374,Egyptian,Egyptian,Egyptian,antonycleo,,2
+375,Elbow,Elbow,ELBOW,measure,a simple constable,28
+378,emilia,Emilia,EMILIA,othello,Wife to Iago,103
+379,Emilia-wt,Emilia,EMILIA,winterstale,a lady attending on Hermione,4
+381,Eros,Eros,EROS,antonycleo,friend to Antony,27
+383,escalus,Prince Escalus,PRINCE,romeojuliet,Prince of Verona,16
+384,Escalus-m4m,Escalus,ESCALUS,measure,Escalus,78
+387,Euphronius,Euphronius,EUPHRONIUS,antonycleo,an ambassador from Antony to Caesar,5
+390,FABIAN-12,Fabian,FABIAN,12night,servant to Olivia,51
+391,Fairy,Fairy,Fairy,midsummer,,4
+397,fenton,Fenton,FENTON,merrywives,a gentleman,20
+398,Ferdinand,Ferdinand,FERDINAND,loveslabours,king of Navarre,117
+399,Ferdinand-tem,Ferdinand,FERDINAND,tempest,son to the King of Naples,31
+400,FESTE,Feste,Clown,12night,~a clown, servant to Olivia~,104
+401,FifthCitizen,Fifth Citizen,Fifth Citizen,coriolanus,,1
+403,FirstAttendant,First Attendant,First Attendant,antonycleo,,3
+404,FirstBandit,First Bandit,First Bandit,timonathens,,5
+405,FirstBrother,First Brother,First Brother,cymbeline,an apparition,2
+406,FirstCaptain-cym,First British Captain,First Captain,cymbeline,,2
+408,FirstCitizen,First Citizen,First Citizen,coriolanus,,33
+410,FirstCitizen-jc,First Citizen,First Citizen,juliuscaesar,,18
+413,FirstCommoner,First Commoner,First Commoner,juliuscaesar,,1
+416,FirstGaoler,First Gaoler,First Gaoler,cymbeline,,9
+418,FirstGentleman,First Gentleman,First Gentleman,measure,,12
+419,FirstGentleman-aw,First Gentleman,First Gentleman,allswell,,7
+420,FirstGentleman-cym,First Gentleman,First Gentleman,cymbeline,a gentleman of Cymbeline's court,10
+423,FirstGentleman-wt,First Gentleman,First Gentleman,winterstale,,6
+425,FirstGuard,First Guard,First Guard,antonycleo,,11
+429,FirstLady,First Lady,First Lady,timonathens,,1
+430,FirstLady-cym,First Lady,First Lady,cymbeline,,2
+431,FirstLady-wt,First Lady,First Lady,winterstale,,4
+432,FirstLord,First Lord,First Lord,coriolanus,,4
+433,FirstLord-aw,First Lord,First Lord,allswell,,48
+434,firstlord-ayli,First Lord,FIRST LORD,asyoulikeit,,6
+435,FirstLord-cym,First Lord,First Lord,cymbeline,a lord of Cymbeline's court,15
+436,FirstLord-lll,First Lord,First Lord,loveslabours,,2
+438,FirstLord-tim,First Lord,First Lord,timonathens,,28
+439,FirstLord-wt,First Lord,First Lord,winterstale,,14
+440,FirstMerchant,First Merchant,First Merchant,comedyerrors,friend to Antipholus of Syracuse,3
+445,FirstOfficer-12,First Officer,First Officer,12night,,5
+446,FirstOfficer-ac,First Officer,First Officer,antonycleo,,0
+447,FirstOfficer-cor,First Officer,First Officer,coriolanus,,4
+448,FirstOutlaw,First Outlaw,First Outlaw,twogents,,11
+452,FirstRoman,First Roman,First Roman,coriolanus,,1
+455,FirstSenator,First Senator,First Senator,timonathens,,27
+456,FirstSenator-cym,First Senator,First Senator,cymbeline,,2
+458,FirstServant-ac,First Servant,First Servant,antonycleo,,4
+459,FirstServant-mww,First Servant,First Servant,merrywives,,2
+461,FirstServant-tim,First Servant,First Servant,timonathens,,7
+462,FirstServant-wt,First Servant,First Servant,winterstale,,2
+463,FirstServiceman,First Serviceman,First Serviceman,coriolanus,,0
+464,FirstServingman,First Servingman,First Servingman,coriolanus,,19
+465,FirstSoldier-ac,First Soldier,First Soldier,antonycleo,,14
+466,FirstSoldier-aw,First Soldier,First Soldier,allswell,,37
+468,FirstSoldier-jc,First Soldier,First Soldier,juliuscaesar,,4
+469,FirstStranger,First Stranger,First Stranger,timonathens,,4
+471,FirstTribune,First Tribune,First Tribune,cymbeline,,3
+474,Flaminius-tim,Flaminius,Flaminius,timonathens,,10
+475,Flavius,Flavius,FLAVIUS,timonathens,steward to Timon,41
+476,Flavius-jc,Flavius,FLAVIUS,juliuscaesar,a tribune,5
+477,fleance,Fleance,FLEANCE,macbeth,Son to Banquo,2
+478,Florizel,Florizel,FLORIZEL,winterstale,prince of Bohemia,45
+480,Flute,Flute,FLUTE,midsummer,a bellows-mender,18
+481,fool-kl,Fool,Fool,kinglear,,58
+482,Fool-tim,Fool,Fool,timonathens,,9
+483,ford,Ford,FORD,merrywives,a gentleman dwelling at Windsor,99
+484,Forester,Forester,Forester,loveslabours,,4
+485,fortinbras,Fortinbras,Fort,hamlet,Prince of Norway,6
+486,FourthCitizen,Fourth Citizen,Fourth Citizen,coriolanus,,3
+487,FourthCitizen-jc,Fourth Citizen,Fourth Citizen,juliuscaesar,,16
+488,FourthLord,Fourth Lord,Fourth Lord,timonathens,,3
+489,FourthLord-aw,Fourth Lord,Fourth Lord,allswell,,1
+491,FourthSoldier-ac,Fourth Soldier,Fourth Soldier,antonycleo,,3
+492,Francisca,Francisca,FRANCISCA,measure,a nun,2
+493,francisco,Francisco,Fran,hamlet,a soldier,8
+494,Francisco-tem,Francisco,FRANCISCO,tempest,a lord,2
+496,frederick,Frederick,FREDERICK,asyoulikeit,~the Duke's brother, and usurper of his dominions~,20
+499,Frenchman,Frenchman,Frenchman,cymbeline,friend to Philario,7
+501,friarfrancis,Friar Francis,FRIAR FRANCIS,muchado,,16
+502,friarjohn,Friar John,FRIAR JOHN,romeojuliet,Franciscan friar,4
+503,friarlaurence,Friar Laurence,FRIAR LAURENCE,romeojuliet,Franciscan friar,55
+504,FriarPeter,Friar Peter,FRIAR PETER,measure,,7
+505,FriarThomas,Friar Thomas,FRIAR THOMAS,measure,,3
+506,Froth,Froth,FROTH,measure,a foolish gentleman,8
+508,Gallus,Gallus,GALLUS,antonycleo,friend to Caesar,1
+509,Gaoler,Gaoler,Gaoler,comedyerrors,,1
+510,Gaoler-wt,Gaoler,Gaoler,winterstale,,6
+514,garterhost,Host,Host,merrywives,host of the Garter Inn,46
+516,Gentleman-aw,Gentleman,Gentleman,allswell,,9
+518,gentleman-kl,Gentleman,Gent,kinglear,,41
+519,gentleman-oth,Gentleman,Gentleman,othello,,1
+521,Gentleman-wt,Gentleman,Gentleman,winterstale,,5
+523,gentlewoman-cor,Gentlewoman,Gentlewoman,coriolanus,attending on Virgilia,1
+524,gentlewoman-mac,Gentlewoman,Gentlewoman,macbeth,,11
+525,gents-ham,Gentlemen,Gentlemen,hamlet,,1
+527,gertrude,Gertrude,Queen,hamlet,Queen of Denmark and mother to Hamlet,72
+531,glouchester,Earl of Glouchester,Glou,kinglear,,118
+532,goneril,Goneril,Gon,kinglear,daughter to Lear,53
+533,Gonzalo,Gonzalo,GONZALO,tempest,an honest old counsellor,52
+538,gratiano,Gratiano,GRATIANO,othello,Brother to Brabantio,20
+539,Gratiano-mv,Gratiano,GRATIANO,merchantvenice,friend to Antonio and Bassiano,48
+541,gregory,Gregory,GREGORY,romeojuliet,Servant to Gregory,16
+542,gremio,Gremio,GREMIO,tamingshrew,,58
+549,grumio,Grumio,GRUMIO,tamingshrew,Petruchio's man,63
+550,Guard,Guard,Guard,antonycleo,,2
+551,Guiderius,Guiderius,GUIDERIUS,cymbeline,~son to Cymbeline, disguised under the name of Polydote, supposed son to Morgan~,62
+552,guildenstern,Guildenstern,Guil,hamlet,courtier,29
+555,haberdasher,Haberdasher,HABERDASHER,tamingshrew,,1
+556,hamgent,Gentleman,Gent,hamlet,courtier,2
+557,hamghost,Father's Ghost,Ghost,hamlet,Ghost of Hamlet's Father,15
+558,hamlet,Hamlet,Ham,hamlet,son of the former king and nephew to the present king,358
+559,hamplayers,Players,,hamlet,,0
+560,hampriest,Priest,Priest,hamlet,,2
+563,hecate,Hecate,HECATE,macbeth,,2
+564,Hector,Hector,HECTOR,troilus,~son of Priam, king of Troy~,57
+565,Helen,Helen,HELEN,troilus,wife to Menelaus,17
+566,HELENA,Helena,HELENA,allswell,a gentlewoman protected by the Countess,109
+567,Helena-mnd,Helena,HELENA,midsummer,in love with Demetrius,36
+568,Helen-cym,Helen,HELEN,cymbeline,a lady attending on Cymbeline,0
+569,Helenus,Helenus,HELENUS,troilus,~son of Priam, king of Troy~,1
+577,herald-cor,Herald,Herald,coriolanus,,2
+580,herald-kl,Herald,Her,kinglear,,4
+581,herald-oth,Herald,Herald,othello,,1
+582,Hermia,Hermia,HERMIA,midsummer,~daughter to Egeus, in love with Lysander~,48
+583,Hermione,Hermione,HERMIONE,winterstale,queen to Leontes,35
+584,hero,Hero,HERO,muchado,Daughter to Leonato,44
+585,Hippolyta,Hippolyta,HIPPOLYTA,midsummer,~queen of the Amazons, betrothed to Theseus~,14
+586,Holofernes,Holofernes,HOLOFERNES,loveslabours,a schoolmaster,54
+587,horatio,Horatio,Hor,hamlet,friend to Hamlet,109
+588,hortensio,Hortensio,HORTENSIO,tamingshrew,,70
+589,Hortensius,Hortensius,HORTENSIUS,timonathens,,6
+590,Host,Host,Host,twogents,where Julia lodges,16
+591,hostess-ts,Hostess,HOSTESS,tamingshrew,,3
+595,huntsman1,First Huntsman,FIRST HUNTSMAN,tamingshrew,,4
+596,huntsman2,Second Huntsman,SECOND HUNTSMAN,tamingshrew,,2
+597,hymen,Hymen,HYMEN,asyoulikeit,,1
+598,Iachimo,Iachimo,IACHIMO,cymbeline,~friend to Philario, an Italian.~,77
+599,iago,Iago,IAGO,othello,Othello's ancient (?),272
+600,Imogen,Imogen,IMOGEN,cymbeline,daughter to Cymbeline by a former queen,118
+601,Iras,Iras,IRAS,antonycleo,attendant on Cleopatra,18
+602,Iris,Iris,IRIS,tempest,presented by spirits,4
+604,Isabella-m4m,Isabella,ISABELLA,measure,sister to Claudio,129
+607,Jaquenetta,Jaquenetta,JAQUENETTA,loveslabours,a country wench,13
+608,jaques1,Jaques (lord),JAQUES,asyoulikeit,~the Duke's brother, and usurper of his dominions~,57
+609,jaques2,Jaques (son),JAQUES DE BOYS,asyoulikeit,~the Duke's brother, and usurper of his dominions~,2
+610,Jessica,Jessica,JESSICA,merchantvenice,daughter to Shylock,26
+611,Jeweller,Jeweller,Jeweller,timonathens,,4
+618,joseph-ts,Joseph,JOSEPH,tamingshrew,a servingman,1
+620,Julia-tg,Julia,JULIA,twogents,beloved of Proteus,107
+621,juliet,Juliet,JULIET,romeojuliet,Daughter to Capulet,118
+622,Juliet-m4m,Juliet,JULIET,measure,beloved of Claudio,7
+623,juliuscaesar,Caesar,CAESAR,juliuscaesar,(Julius Caesar),42
+624,juniusbrutus,Junius Brutus,BRUTUS,coriolanus,tribune of the people,91
+625,Juno,Juno,JUNO,tempest,presented by spirits,2
+626,Jupiter,Jupiter,Jupiter,cymbeline,,1
+627,Justice,Justice,Justice,measure,,3
+629,Katharine-iii,Katharine,KATHARINE,loveslabours,lady attending on the princess,25
+630,katherina,Katherina,KATHERINA,tamingshrew,the shrew,82
+634,kingfrance-aw,King of France,KING,allswell,,87
+635,kingfrance-kl,King of France,France,kinglear,,5
+638,knight-kl,Knight,Knight,kinglear,,5
+641,ladycapulet,Lady Capulet,LADY CAPULET,romeojuliet,Wife to Capulet,45
+642,Lady-cym,Lady,Lady,cymbeline,,8
+645,ladymacbeth,Lady Macbeth,LADY MACBETH,macbeth,,59
+646,ladymacduff,Lady Macduff,LADY MACDUFF,macbeth,,19
+647,ladymontague,Lady Montague,LADY MONTAGUE,romeojuliet,Wife to Montague,2
+650,laertes,Laertes,Laer,hamlet,son to Polonius,62
+651,LAFEU,Lafeu,LAFEU,allswell,an old lord,97
+653,lartius,Titus Lartius,TITUS,coriolanus,general against the Volscians,23
+654,Launce,Launce,LAUNCE,twogents,the like to Proteus,68
+655,Launcelot,Launcelot Gobbo,LAUNCELOT,merchantvenice,~the clown, servant to Shylock~,44
+656,Lavinia,Lavinia,LAVINIA,titus,,15
+658,lear,Lear,Lear,kinglear,King of Britain,188
+659,lebeau,Le Beau,LE BEAU,asyoulikeit,a courtier attending upon Frederick,14
+661,lennox,Lennox,LENNOX,macbeth,Nobleman of Scotland,21
+662,Leonardo,Leonardo,LEONARDO,merchantvenice,servant to Bassiano,2
+663,leonato,Leonato,LEONATO,muchado,Governor of Messina,120
+664,Leonatus,Sicilius Leonatus,Sicilius Leonatus,cymbeline,an apparition,7
+666,Leontes,Leontes,LEONTES,winterstale,king of Sicilia,125
+670,lieutenant,Lieutenant,LIEUTENANT,coriolanus,to Aufidius,4
+672,Ligarius,Ligarius,LIGARIUS,juliuscaesar,a conspirator against Caesar,5
+673,lodovico,Lodovico,LODOVICO,othello,Kinsman to Brabantio,33
+674,Longaville,Longaville,LONGAVILLE,loveslabours,lord attending on the king,40
+675,lord-ayli,Lord,LORD,asyoulikeit,,2
+680,Lord-cym,Lord,Lord,cymbeline,,6
+683,lord-ham,Lord,Lord,hamlet,,3
+687,lord-ma,Lord,Lord,muchado,,1
+688,lord-mac,Lord,Lord,macbeth,,3
+696,Lords-cym,Lords,Lords,cymbeline,,0
+697,lords-mac,Lords,Lords,macbeth,,3
+700,Lords-wt,Lords,Lords,winterstale,,2
+701,lord-ts,Lord,LORD,tamingshrew,,17
+703,Lord-wt,Lord,Lord,winterstale,,4
+704,Lorenzo,Lorenzo,LORENZO,merchantvenice,in love with Jessica,47
+706,LUCE,Luce,LUCE,comedyerrors,servant to Adriana,7
+707,lucentio,Lucentio,LUCENTIO,tamingshrew,~son to Vincentio, in love with Bianca~,61
+708,Lucetta,Lucetta,LUCETTA,twogents,waiting-woman to Julia,48
+709,LUCIANA,Luciana,LUCIANA,comedyerrors,sister to Adriana,43
+710,lucianus,Lucianus,Luc,hamlet,,0
+711,Lucilius,Lucilius,LUCILIUS,timonathens,servant to Timon,13
+712,Lucilius-jc,Lucilius,LUCILIUS,juliuscaesar,friend to Brutus,10
+713,LuciliusServant,Lucilius' Servant,Lucilius' Servant,timonathens,,0
+714,Lucio,Lucio,LUCIO,measure,a fantastic,111
+715,Lucius,Lucius,LUCIUS,titus,son to Titus Andronicus,51
+716,Lucius-jc,Lucius,LUCIUS,juliuscaesar,servant to Brutus,24
+717,Lucius-tim,Lucius,LUCIUS,timonathens,flattering lord,0
+718,Lucullus,Lucullus,LUCULLUS,timonathens,flattering lord,6
+721,Lysander,Lysander,LYSANDER,midsummer,in love with Hermia,50
+723,macbeth,Macbeth,MACBETH,macbeth,General of the King's army,146
+724,macduff,Macduff,MACDUFF,macbeth,Nobleman of Scotland,59
+726,malcolm,Malcolm,MALCOLM,macbeth,Son of Duncan,40
+727,MALVOLIO,Malvolio,MALVOLIO,12night,steward to Olivia,87
+728,Mamillius,Mamillius,MAMILLIUS,winterstale,young prince of Sicilia,13
+730,marcellus,Marcellus,Mar,hamlet,Officer,37
+731,MarcusAndronicus,Marcus Andronicus,MARCUS ANDRONICUS,titus,~tribune of the people, and brother to Titus~,63
+732,Mardian,Mardian,MARDIAN,antonycleo,~a eunuch, attendant on Cleopatra~,7
+733,Margarelon,Margarelon,MARGARELON,troilus,a bastard son of Priam,3
+734,margaret,Margaret,MARGARET,muchado,Gentlewoman attending on Hero,26
+737,MARIA,Maria,MARIA,12night,Olivia's woman,59
+738,Maria-lll,Maria,MARIA,loveslabours,lady attending on the princess,22
+739,MARIANA,Mariana,MARIANA,allswell,neighbor and friend to the widow,5
+740,Mariana-m4m,Mariana,MARIANA,measure,,24
+742,Mariners,Mariners,Mariners,tempest,,1
+743,Mariner-wt,Mariner,Mariner,winterstale,,3
+747,martext,Sir Oliver Martext,MARTEXT,asyoulikeit,a vicar,3
+748,Martius,Martius,MARTIUS,titus,son to Titus Andronicus,10
+749,Marullus,Marullus,MARULLUS,juliuscaesar,a tribune,6
+752,MasterShip,Master,Master,tempest,master of a ship,2
+757,Mecaenas,Mecaenas,MECAENAS,antonycleo,friend to Caesar,16
+759,Menas,Menas,MENAS,antonycleo,friend to Caesar,35
+760,Menecrates,Menecrates,MENECRATES,antonycleo,friend to Pompey,2
+761,Menelaus,Menelaus,MENELAUS,troilus,Agamemnon's brother,11
+762,menenius,Menenius Agrippa,MENENIUS,coriolanus,friend to Coriolanus,162
+763,menteith,Menteith,MENTEITH,macbeth,Nobleman of Scotland,5
+764,Mercade,Mercade,MERCADE,loveslabours,lord attending on the princess of France,3
+765,Merchant,Merchant,Merchant,timonathens,,8
+766,mercutio,Mercutio,MERCUTIO,romeojuliet,~Kinsman to Escalus the prince, and friend to Romeo~,62
+767,Messala,Messala,MESSALA,juliuscaesar,friend to Brutus,20
+768,Messenger-ac,Messenger,Messenger,antonycleo,,42
+769,Messenger-cor,Messenger,Messenger,coriolanus,,12
+770,Messenger-cym,Messenger,Messenger,cymbeline,,2
+778,messenger-ham,Messenger,Mess,hamlet,,3
+779,Messenger-jc,Messenger,Messenger,juliuscaesar,,1
+781,messenger-kl,Messenger,Mess,kinglear,,1
+782,Messenger-m4m,Messenger,Messenger,measure,,1
+783,messenger-ma,Messenger,Messenger,muchado,,17
+784,messenger-mac,Messenger,Messenger,macbeth,,6
+785,messenger-oth,Messenger,Messenger,othello,,2
+788,Messenger-ta,Messenger,Messenger,titus,,1
+789,Messenger-tim,Messenger,Messenger,timonathens,,6
+790,messenger-ts,Messenger,MESSENGER,tamingshrew,,1
+791,MetellusCimber,Metellus Cimber,Metellus Cimber,juliuscaesar,a conspirator against Caesar,5
+793,Miranda,Miranda,MIRANDA,tempest,daughter to Prospero,49
+794,mistressford,Mistress Ford,MISTRESS FORD,merrywives,,85
+795,MistressOverdone,Mistress Overdone,MISTRESS OVERDONE,measure,a bawd,15
+796,mistresspage,Mistress Page,MISTRESS PAGE,merrywives,,101
+797,montague,Montague,MONTAGUE,romeojuliet,Head of the house of Montague,10
+798,montano,Montano,MONTANO,othello,Othello's predecessor in the government of Cyprus,24
+800,Mopsa,Mopsa,MOPSA,winterstale,a shepherdess,13
+803,Moth,Moth,MOTH,loveslabours,page to Armado,78
+804,Mother,Mother,Mother,cymbeline,an apparition,3
+805,Moth-mnd,Moth,MOTH,midsummer,a fairy,2
+808,Mustardseed,Mustardseed,MUSTARDSEED,midsummer,a fairy,5
+809,Mutius,Mutius,MUTIUS,titus,son to Titus Andronicus,3
+810,Myrmidons,Myrmidons,MYRMIDONS,troilus,soldiers of Achilles in the Trojan war,1
+811,nathaniel-ts,Nathaniel,NATHANIEL,tamingshrew,a servingman,4
+812,Nerissa,Nerissa,NERISSA,merchantvenice,Portia's maid-in-waiting,36
+813,Nestor,Nestor,NESTOR,troilus,a Greek prince,38
+814,nicholas-ts,Nicholas,NICHOLAS,tamingshrew,a servingman,1
+816,norcapt,Norwegian Captain,Capt,hamlet,,7
+817,nurse-rj,Nurse,Nurse,romeojuliet,Nurse to Juliet,90
+818,Nurse-ta,Nurse,Nurse,titus,,10
+820,Nymphs,Nymphs,Nymphs,tempest,presented by spirits,0
+821,Oberon,Oberon,OBERON,midsummer,king of the fairies,29
+822,Octavia,Octavia,OCTAVIA,antonycleo,sister to Caesar and wife to Antony,13
+824,Officer-ce,Officer,Officer,comedyerrors,,11
+825,Officer-cor,Officer,Officer,coriolanus,,1
+827,Officer-wt,Officer,Officer,winterstale,,5
+828,OldAthenian,Old Athenian,Old Athenian,timonathens,,10
+829,OldGobbo,Old Gobbo,GOBBO,merchantvenice,father to Launcelot,19
+831,oldman-kl,Old Man,Old Man,kinglear,tenant to Glouchester,9
+832,oldman-mac,Old Man,Old Man,macbeth,,4
+833,OldShepherd,Old Shepherd,Shepherd,winterstale,reputed father of Perdita,42
+834,oliver,Oliver,OLIVER,asyoulikeit,son of Sir Rowland de Boys,37
+835,OLIVIA,Olivia,OLIVIA,12night,,118
+836,ophelia,Ophelia,Oph,hamlet,daughter to Polonius,58
+837,orlando,Orlando,ORLANDO,asyoulikeit,son of Sir Rowland de Boys,120
+839,ORSINO,Orsino,DUKE ORSINO,12night,Duke of Illyria,59
+840,osric,Osric,Osr,hamlet,courtier,25
+842,oswald,Oswald,Osw,kinglear,steward to Goneril,38
+843,othello,Othello,OTHELLO,othello,A noble Moor in the service of the Ventian state,274
+844,Outlaws,Outlaws,Outlaws,twogents,,1
+845,page1-ayli,First Page,FIRST PAGE,asyoulikeit,,3
+846,page2-ayli,Second Page,SECOND PAGE,asyoulikeit,,2
+847,Page-aw,Page,Page,allswell,,1
+850,page-mww,Page,PAGE,merrywives,a gentleman dwelling at Windsor,75
+852,page-rj,Page,PAGE,romeojuliet,Page to Paris,4
+853,Page-tim,Page,Page,timonathens,,4
+854,page-ts,Page,PAGE,tamingshrew,,8
+855,Painter,Painter,Painter,timonathens,,30
+857,Pandarus,Pandarus,PANDARUS,troilus,uncle to Cressida,153
+858,Panthino,Panthino,PANTHINO,twogents,servant to Antonio,14
+859,paris,Paris,PARIS,romeojuliet,~A young nobleman, kinsman to Escalus the prince~,23
+860,Paris-tc,Paris,PARIS,troilus,~son of Priam, king of Troy~,27
+861,PAROLLES,Parolles,PAROLLES,allswell,a follower of Bertram,141
+863,patrician,Patrician,A Patrician,coriolanus,,3
+864,Patroclus,Patroclus,PATROCLUS,troilus,a Greek prince,37
+865,Paulina,Paulina,PAULINA,winterstale,wife to Antigonus,59
+866,Peaseblossom,Peaseblossom,PEASEBLOSSOM,midsummer,a fairy,4
+867,pedant,Pedant,PEDANT,tamingshrew,,20
+870,Perdita,Perdita,PERDITA,winterstale,daughter to Leontes and Hermione,25
+874,peter-rj,Peter,PETER,romeojuliet,Servant to Julet's nurse,13
+875,peter-ts,Peter,PETER,tamingshrew,a servingman,2
+877,petruchio,Petruchio,PETRUCHIO,tamingshrew,~a gentleman of Verona, a suitor to Katherina~,158
+878,phebe,Phebe,PHEBE,asyoulikeit,a shepherdess,23
+879,Philario,Philario,PHILARIO,cymbeline,~friend to Posthumus, an Italian.~,14
+882,philip-ts,Philip,PHILIP,tamingshrew,a servingman,1
+883,Philo,Philo,PHILO,antonycleo,friend to Antony,2
+884,Philostrate,Philostrate,PHILOSTRATE,midsummer,master of the revels to Theseus,6
+885,Philotus,Philotus,PHILOTUS,timonathens,servant to Timon's creditors,6
+886,Phrynia,Phrynia,PHRYNIA,timonathens,mistress to Alcibiades,4
+887,PINCH,Pinch,PINCH,comedyerrors,a schoolmaster,6
+888,Pindarus,Pindarus,PINDARUS,juliuscaesar,servant to Cassius,5
+889,Pisanio,Pisanio,PISANIO,cymbeline,servant to Posthumus,58
+891,players-ts,Players,PLAYERS,tamingshrew,,1
+892,player-ts,Player,PLAYER,tamingshrew,,3
+894,Poet-jc,Poet,Poet,juliuscaesar,,3
+895,Poet-tim,Poet,Poet,timonathens,,30
+897,Polixenes,Polixenes,POLIXENES,winterstale,king of Bohemia,57
+898,polonius,Polonius,Pol,hamlet,Lord Chamberlain,86
+899,Pompey,Pompey,POMPEY,antonycleo,(Sextus Pompeius),41
+900,Pompey-m4m,Pompey,POMPEY,measure,servant to Mistress Overdone,60
+901,Popilius,Popilius,POPILIUS,juliuscaesar,(Popilius Lena),2
+905,porter-mac,Porter,Porter,macbeth,,4
+906,Portia,Portia,PORTIA,juliuscaesar,wife to Brutus,16
+907,Portia-mv,Portia,PORTIA,merchantvenice,a rich heiress,117
+910,PosthumusLeonatus,Posthumus Leonatus,POSTHUMUS LEONATUS,cymbeline,~a gentleman, husband to Imogen~,77
+911,Priam,Priam,PRIAM,troilus,king of Troy,6
+912,Priest-12,Priest,Priest,12night,,1
+914,PrinceArragon,Prince of Arragon,ARRAGON,merchantvenice,suitor to Portia,4
+919,PrinceMorocco,Prince of Morocco,MOROCCO,merchantvenice,suitor to Portia,7
+921,PrincessFrance,Princess of France,PRINCESS,loveslabours,,102
+922,Proculeius,Proculeius,PROCULEIUS,antonycleo,friend to Caesar,10
+923,Prospero,Prospero,PROSPERO,tempest,the rightful Duke of Milan,115
+924,Proteus,Proteus,PROTEUS,twogents,a gentleman,147
+925,Provost,Provost,Provost,measure,,65
+926,Publius,Publius,PUBLIUS,titus,son to Marcus the Tribune,5
+927,publius-jc,Publius,PUBLIUS,juliuscaesar,Senator,2
+928,Puck,Puck,PUCK,midsummer,or Robin Goodfellow,33
+930,Queen-cym,Queen,QUEEN,cymbeline,wife to Cymbeline,27
+936,Quince,Quince,QUINCE,midsummer,a carpenter,40
+937,Quintus,Quintus,QUINTUS,titus,son to Titus Andronicus,11
+939,Reapers,Reapers,Reapers,tempest,presented by spirits,0
+940,regan,Regan,Reg,kinglear,daughter to Lear,73
+942,reynaldo,Reynaldo,Rey,hamlet,servant to Polonius,13
+947,robin,Robin,ROBIN,merrywives,page to Falstaff,6
+948,roderigo,Roderigo,RODERIGO,othello,A Venetian gentleman,59
+949,RomanCaptain,Roman Captain,Captain,cymbeline,,4
+950,Roman-cor,Roman,Roman,coriolanus,,10
+951,romeo,Romeo,ROMEO,romeojuliet,Son to Montague,163
+952,rosalind,Rosalind,ROSALIND,asyoulikeit,daughter to the banished Duke,201
+953,Rosaline-lll,Rosaline,ROSALINE,loveslabours,lady attending on the princess,75
+954,rosencrantz,Rosencrantz,Ros,hamlet,courtier,48
+955,ross,Ross,ROSS,macbeth,Nobleman of Scotland,39
+957,rugby,Rugby,RUGBY,merrywives,servant to Doctor Caius,9
+959,sailor-ham,Sailor,Sailor,hamlet,,2
+960,sailor-oth,Sailor,Sailor,othello,,2
+961,Salanio,Salanio,SALANIO,merchantvenice,friend to Antonio and Bassiano,18
+962,Salarino,Salarino,SALARINO,merchantvenice,friend to Antonio and Bassiano,27
+963,Salerio,Salerio,SALERIO,merchantvenice,friend to Antonio and Bassiano,6
+967,sampson,Sampson,SAMPSON,romeojuliet,Servant to Capulet,20
+968,Saturninus,Saturninus,SATURNINUS,titus,~son to the late Emperor of Rome, and afterwards
+	declared Emperor~,49
+969,Scarus,Scarus,SCARUS,antonycleo,friend to Antony,12
+974,SeaCaptain,Captain,Captain,12night,friend to Viola,10
+975,SEBASTIAN,Sebastian,SEBASTIAN,12night,brother to Viola,31
+976,Sebastian-tem,Sebastian,SEBASTIAN,tempest,the King's brother,67
+977,SecondAttendant,Second Attendant,Second Attendant,antonycleo,,1
+978,SecondBandit,Second Bandit,Second Bandit,timonathens,,4
+979,SecondBrother,Second Brother,Second Brother,cymbeline,an apparition,2
+980,SecondCaptain-cym,Second British Captain,Second Captain,cymbeline,,2
+982,SecondCitizen,Second Citizen,Second Citizen,coriolanus,,18
+983,SecondCitizen-jc,Second Citizen,Second Citizen,juliuscaesar,,18
+985,SecondCommoner,Second Commoner,Second Commoner,juliuscaesar,,6
+987,SecondGaoler,Second Gaoler,Second Gaoler,cymbeline,,1
+988,SecondGentleman,Second Gentleman,Second Gentleman,measure,,9
+989,SecondGentleman-aw,Second Gentleman,Second Gentleman,allswell,,5
+990,SecondGentleman-cym,Second Gentleman,Second Gentleman,cymbeline,a gentleman of Cymbeline's court,9
+993,SecondGentleman-wt,Second Gentleman,Second Gentleman,winterstale,,4
+995,SecondGuard,Second Guard,Second Guard,antonycleo,,4
+999,SecondLady-wt,Second Lady,Second Lady,winterstale,,3
+1000,SecondLord,Second Lord,Second Lord,coriolanus,,3
+1001,SecondLord-aw,Second Lord,Second Lord,allswell,,57
+1002,secondlord-ayli,Second Lord,SECOND LORD,asyoulikeit,,2
+1003,SecondLord-cym,Second Lord,Second Lord,cymbeline,a lord of Cymbeline's court,20
+1005,SecondLord-tim,Second Lord,Second Lord,timonathens,,29
+1006,SecondMerchant,Second Merchant,Second Merchant,comedyerrors,indebted to Angelo,13
+1008,SecondMessenger-ac,Second Messenger,Second Messenger,antonycleo,,2
+1009,SecondMessenger-cor,Second Messenger,Second Messenger,coriolanus,,5
+1014,SecondOfficer-12,Second Officer,Second Officer,12night,,3
+1015,SecondOfficer-ac,Second Officer,Second Officer,antonycleo,,0
+1016,SecondOfficer-cor,Second Officer,Second Officer,coriolanus,,3
+1017,SecondOutlaw,Second Outlaw,Second Outlaw,twogents,,10
+1021,SecondRoman,Second Roman,Second Roman,coriolanus,,1
+1024,SecondSenator-cym,Second Senator,Second Senator,cymbeline,,1
+1025,SecondSenator-tim,Second Senator,Second Senator,timonathens,,14
+1027,SecondServant-ac,Second Servant,Second Servant,antonycleo,,3
+1028,SecondServant-mww,Second Servant,Second Servant,merrywives,,1
+1029,SecondServant-tim,Second Servant,Second Servant,timonathens,,5
+1030,SecondServant-wt,Second Servant,Second Servant,winterstale,,1
+1031,SecondServiceman,Second Serviceman,Second Serviceman,coriolanus,,0
+1032,SecondServingman,Second Servingman,Second Servingman,coriolanus,,19
+1033,SecondSoldier-ac,Second Soldier,Second Soldier,antonycleo,,11
+1034,SecondSoldier-aw,Second Soldier,Second Soldier,allswell,,2
+1035,SecondSoldier-jc,Second Soldier,Second Soldier,juliuscaesar,,2
+1036,SecondStranger,Second Stranger,Second Stranger,timonathens,,3
+1039,Seleucus,Seleucus,SELEUCUS,antonycleo,attendant on Cleopatra,3
+1040,Sempronius,Sempronius,SEMPRONIUS,titus,kinsman to Titus,0
+1041,Sempronius-tim,Sempronius,SEMPRONIUS,timonathens,flattering lord,2
+1042,senator-oth,Senator,,othello,A senator of Venice,0
+1043,Senator-tim,Senator,Senator,timonathens,,4
+1047,sergeant-mac,Sergeant,Sergeant,macbeth,,3
+1048,Servant,Servant,Servant,troilus,servant to Diomedes,15
+1049,Servant-12,Servant,Servant,12night,,1
+1050,servant1-kl,Servant 1,Serv1,kinglear,,4
+1051,servant1-ts,First Servant,FIRST SERVANT,tamingshrew,,6
+1052,servant2-kl,Servant 2,Serv2,kinglear,,2
+1053,servant2-ts,Second Servant,SECOND SERVANT,tamingshrew,,4
+1054,servant3-kl,Servant 3,Serv3,kinglear,,2
+1055,servant3-ts,Third Servant,THIRD SERVANT,tamingshrew,,4
+1056,Servant-aw,Servant,Servant,allswell,,1
+1057,Servant-ce,Servant,Servant,comedyerrors,,2
+1063,servant-ham,Servant,Servant,hamlet,,1
+1064,Servant-jc,Servant,Servant,juliuscaesar,,11
+1066,Servant-m4m,Servant,Servant,measure,,3
+1067,servant-mac,Servant,Servant,macbeth,,5
+1068,Servant-mv,Servant,Servant,merchantvenice,,4
+1069,servant-mww,Servant,Servant,merrywives,,1
+1071,servant-rj,Servant,Servant,romeojuliet,,10
+1073,servants-ts,Servants,ALL SERVANTS,tamingshrew,,1
+1074,Servant-tim,Servant,Servant,timonathens,,9
+1075,servant-ts,Servant,SERVANT,tamingshrew,,2
+1076,Servant-wt,Servant,Servant,winterstale,,10
+1077,Servilius,Servilius,SERVILIUS,timonathens,servant to Timon,8
+1079,SeventhCitizen,Seventh Citizen,Seventh Citizen,coriolanus,,1
+1080,SeveralCitizens,Several Citizens,Several Citizens,juliuscaesar,,2
+1081,sexton-ma,Sexton,Sexton,muchado,,7
+1082,seyton,Seyton,SEYTON,macbeth,An officer attending on Macduff,5
+1089,Shylock,Shylock,SHYLOCK,merchantvenice,a rich Jew,79
+1090,sicinius,Sicinius Velutus,SICINIUS,coriolanus,tribune of the people,117
+1092,Silius,Silius,SILIUS,antonycleo,an officer in Ventidius's army,3
+1093,Silvia,Silvia,SILVIA,twogents,beloved of Valentine,58
+1094,silvius,Silvius,SILVIUS,asyoulikeit,daughter to the banished Duke,24
+1097,simple,Simple,SIMPLE,merrywives,servant to Slender,25
+1098,sirhugh,Sir Hugh Evans,SIR HUGH EVANS,merrywives,a Welsh parson,87
+1109,SirNathaniel,Sir Nathaniel,SIR NATHANIEL,loveslabours,a curate,19
+1120,siward,Siward,SIWARD,macbeth,~Earl of Northumberland, general of English forces~,11
+1121,SixthCitizen,Sixth Citizen,Sixth Citizen,coriolanus,,1
+1122,slender,Slender,SLENDER,merrywives,cousin to Shallow,56
+1123,sly,Christopher Sly,SLY,tamingshrew,a tinker,24
+1126,Snout,Snout,SNOUT,midsummer,a tinker,9
+1127,Snug,Snug,SNUG,midsummer,a joiner,4
+1128,Soldier-ac,Soldier,Soldier,antonycleo,,13
+1132,soldiers-mac,Soldiers,Soldiers,macbeth,,1
+1133,Soldier-tim,Soldier,Soldier,timonathens,,2
+1134,SOLINUS,Solinus,DUKE SOLINUS,comedyerrors,Duke of Ephesus,22
+1135,SomeOthers,Some Others,Some Others,timonathens,,1
+1137,SomeSpeak,Some Speak,Some Speak,timonathens,,1
+1139,son-mac,Son,Son,macbeth,Macduff's son,14
+1140,Soothsayer,Soothsayer,Soothsayer,juliuscaesar,,9
+1141,Soothsayer-ac,Soothsayer,Soothsayer,antonycleo,,14
+1142,Soothsayer-cym,Soothsayer,Soothsayer,cymbeline,,5
+1143,Speed,Speed,SPEED,twogents,a clownish servant to Valentine,117
+1145,Starveling,Starveling,STARVELING,midsummer,a tailor,7
+1146,Stephano,Stephano,STEPHANO,merchantvenice,servant to Portia,3
+1147,Stephano-tem,Stephano,STEPHANO,tempest,a drunken butler,60
+1148,Steward-aw,Steward,Steward,allswell,servant to the Countess,6
+1149,Strato,Strato,STRATO,juliuscaesar,servant to Brutus,4
+1152,tailor,Tailor,TAILOR,tamingshrew,,12
+1154,Tamora,Tamora,TAMORA,titus,,49
+1155,Taurus,Taurus,TAURUS,antonycleo,lieutenant-general to Caesar,1
+1159,Thersites,Thersites,THERSITES,troilus,a deformed and scurrilous Greek,90
+1160,Theseus,Theseus,THESEUS,midsummer,Duke of Athens,48
+1162,ThirdBandit,Third Bandit,Third Bandit,timonathens,,3
+1163,ThirdCitizen,Third Citizen,Third Citizen,coriolanus,,13
+1164,ThirdCitizen-jc,Third Citizen,Third Citizen,juliuscaesar,,16
+1168,ThirdGentleman-wt,Third Gentleman,Third Gentleman,winterstale,,6
+1169,ThirdGuard,Third Guard,Third Guard,antonycleo,,1
+1171,ThirdLord,Third Lord,Third Lord,coriolanus,,1
+1172,ThirdLord-aw,Third Lord,Third Lord,allswell,,0
+1174,ThirdLord-tim,Third Lord,Third Lord,timonathens,,11
+1177,ThirdOfficer-ac,Third Officer,Third Officer,antonycleo,,0
+1178,ThirdOutlaw,Third Outlaw,Third Outlaw,twogents,,8
+1180,ThirdRoman,Third Roman,Third Roman,coriolanus,,1
+1181,ThirdSenator,Third Senator,Third Senator,timonathens,,2
+1182,ThirdServant-tim,Third Servant,Third Servant,timonathens,,2
+1183,ThirdServiceman,Third Serviceman,Third Serviceman,coriolanus,,0
+1184,ThirdServingman,Third Servingman,Third Servingman,coriolanus,,20
+1185,ThirdSoldier-ac,Third Soldier,Third Soldier,antonycleo,,10
+1186,ThirdSoldier-jc,Third Soldier,Third Soldier,juliuscaesar,,1
+1187,ThirdStranger,Third Stranger,Third Stranger,timonathens,,1
+1193,Thurio,Thurio,THURIO,twogents,a foolish rival to Valentine,36
+1194,Thyreus,Thyreus,THYREUS,antonycleo,friend to Caesar,12
+1195,Timandra,Timandra,TIMANDRA,timonathens,mistress to Alcibiades,3
+1196,Time,Time,Time,winterstale,as the chorus,1
+1197,Timon,Timon,TIMON,timonathens,,210
+1198,Tintinius,Tintinius,Tintinius,juliuscaesar,friend to Brutus,10
+1199,Titania,Titania,TITANIA,midsummer,queen of the fairies,23
+1200,TitusAndronicus,Titus Andronicus,TITUS ANDRONICUS,titus,~a noble Roman, general against the Goths.~,117
+1201,Titus-tim,Titus,TITUS,timonathens,servant to Timon's creditors,12
+1202,touchstone,Touchstone,TOUCHSTONE,asyoulikeit,the court jester,74
+1204,tranio,Tranio,TRANIO,tamingshrew,,90
+1207,Trebonius,Trebonius,TREBONIUS,juliuscaesar,a conspirator against Caesar,4
+1209,Tribunes-ta,Tribunes,Tribunes,titus,,1
+1210,Trinculo,Trinculo,TRINCULO,tempest,a jester,39
+1211,Troilus,Troilus,TROILUS,troilus,~son of Priam, king of Troy~,131
+1212,Tubal,Tubal,TUBAL,merchantvenice,~a Jew, his friend~,8
+1213,tullus,Tullus Aufidius,AUFIDIUS,coriolanus,general of the Vulscians,45
+1215,tybalt,Tybalt,TYBALT,romeojuliet,Nephew to Lady Capulet,17
+1217,Ulysses,Ulysses,ULYSSES,troilus,a Greek prince,80
+1218,ursula,Ursula,URSULA,muchado,Gentlewoman attending on Hero,19
+1219,Valentine,Valentine,VALENTINE,titus,kinsman to Titus,0
+1220,VALENTINE-12,Valentine,VALENTINE,12night,gentleman attending on the Duke,3
+1221,Valentine-tg,Valentine,VALENTINE,twogents,a gentleman,149
+1222,valeria,Valeria,VALERIA,coriolanus,friend to Virgilia,14
+1223,Varrius,Varrius,VARRIUS,antonycleo,friend to Pompey,1
+1224,Varrius-m4m,Varrius,VARRIUS,measure,,0
+1225,Varro,Varro,VARRO,juliuscaesar,servant to Brutus,6
+1226,VarroFirst,Varro's First Servant,Varro's First Servant,timonathens,,0
+1227,VarroSecond,Varro's Second Servant,Varro's Second Servant,timonathens,,0
+1230,Ventidius,Ventidius,VENTIDIUS,timonathens,one of Timon's false friends,2
+1231,Ventidius-ac,Ventidius,VENTIDIUS,antonycleo,friend to Antony,4
+1232,verges,Verges,VERGES,muchado,A headborough,18
+1234,vincentio,Vincentio,VINCENTIO,tamingshrew,a merchant of Pisa,23
+1235,Vincentio-m4m,Vincentio,DUKE VINCENTIO,measure,the Duke,194
+1237,VIOLA,Viola,VIOLA,12night,,121
+1238,VIOLENTA,Violenta,VIOLENTA,allswell,neighbor and friend to the widow,0
+1239,virgilia,Virgilia,VIRGILIA,coriolanus,wife to Coriolanus,26
+1240,Volsce,Volsce,Volsce,coriolanus,,9
+1241,voltemand,Voltemand,Volt,hamlet,courtier,1
+1242,volumnia,Volumnia,VOLUMNIA,coriolanus,mother to Coriolanus,57
+1243,Volumnius,Volumnius,VOLUMNIUS,juliuscaesar,friend to Brutus,3
+1248,watchman-ma,Watchman,Watchman,muchado,,10
+1250,widow,Widow,WIDOW,tamingshrew,,8
+1251,WidowFlorence,Widow,Widow,allswell,an old widow of Florence,21
+1253,william-ayli,William,WILLIAM,asyoulikeit,~a country fellow, in love with Audrey~,11
+1255,wmpage,William Page,WILLIAM PAGE,merrywives,~a boy, son to Page~,11
+1263,YoungCoriolanus,Young Coriolanus,Young CORIOLANUS,coriolanus,son to Coriolanus,1
+1264,YoungLucius,Young Lucius,Young LUCIUS,titus,son to Lucius,11
+1265,youngsiward,Young Siward,YOUNG SIWARD,macbeth,Siward's son,4

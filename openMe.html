@@ -1,0 +1,811 @@
+
+<!DOCTYPE html>
+<meta charset="utf-8">
+<style>
+
+/* ---- Page ------------------------------------------------------------------ */
+
+:root {
+  --page-bg: #f5f3ee;
+  --panel-bg: #fff;
+  --rule: #e4dfd4;
+  --ink: #222;
+  --muted: #777;
+  --control-border: #c8c2b6;
+  --control-hover: #f3f0ea;
+  --accent: #3b6fd8;
+  --gutter: 32px;   /* left and right edge every section lines up to */
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;   /* keep the padding inside the 100% width */
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+}
+
+.page-header {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 18px var(--gutter) 14px;
+  background: var(--panel-bg);
+  border-bottom: 1px solid var(--rule);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: -0.01em;
+}
+
+.tagline {
+  margin: 0;
+  color: var(--muted);
+}
+
+main {
+  padding: 0 var(--gutter);
+}
+
+/* A white card for each part of the page, with a ruled header row. */
+.panel {
+  margin-top: 16px;
+  padding: 12px 16px 14px;
+  background: var(--panel-bg);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 -16px 12px;
+  padding: 0 16px 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-label {
+  margin-right: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.page-footer {
+  margin: 20px var(--gutter) 24px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  color: #999;
+  font-size: 12px;
+}
+
+svg text {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  user-select: none;
+}
+
+/* ---- Controls: one look for every button and select ------------------------ */
+
+button,
+select {
+  font: inherit;
+  font-size: 12px;
+  color: #333;
+}
+
+button {
+  padding: 3px 11px;
+  border: 1px solid var(--control-border);
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--control-hover);
+}
+
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+button.active {
+  background: #333;
+  border-color: #333;
+  color: #fff;
+}
+
+select {
+  padding: 3px 8px;
+  border: 1px solid var(--control-border);
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+select:disabled {
+  color: #999;
+  cursor: default;
+}
+
+/* ---- Presets --------------------------------------------------------------- */
+
+.preset-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+#preset-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: #444;
+  font-size: 12px;
+}
+
+#preset-legend:empty::before {
+  content: "Pick a preset to color characters across every play, or choose colors per play below.";
+  color: #999;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 5px;
+  border-radius: 2px;
+  vertical-align: -1px;
+}
+
+#play-presets {
+  margin-bottom: 6px;
+}
+
+.preset-bar-label {
+  margin-right: 2px;
+  color: var(--muted);
+}
+
+/* ---- Timeline -------------------------------------------------------------- */
+
+/* The svg has its own 16px side margins; pull it out so its bars line up
+   with the panel's content edge. */
+#timeline {
+  margin: 0 -16px;
+}
+
+/* Magnify | Parchment switch */
+.view-switch {
+  display: inline-flex;
+  border: 1px solid var(--control-border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.view-switch button {
+  border: none;
+  border-radius: 0;
+}
+
+.view-switch button + button {
+  border-left: 1px solid var(--control-border);
+}
+
+/* ---- Character menu (opens under the active timeline) ---------------------- */
+
+.character-panel {
+  margin: 16px 16px 0;
+  padding: 10px 0 6px;
+  border-top: 1px solid #d6e0f5;
+  font-size: 12px;
+}
+
+.character-panel-header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.character-panel-title {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.character-panel-hint {
+  flex: 1;
+  color: #888;
+}
+
+.character-panel-list {
+  columns: 180px;
+  column-gap: 8px;
+}
+
+.character-chip {
+  --chip-color: #999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  padding: 3px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  break-inside: avoid;
+  user-select: none;
+}
+
+.character-chip:hover {
+  border-color: #888;
+}
+
+.character-chip.on {
+  padding: 2px 7px;   /* 1px less, so the thicker border does not shift the chip */
+  border: 2px solid var(--chip-color);
+  background: color-mix(in srgb, var(--chip-color) 12%, white);
+}
+
+.character-chip:not(.on) .character-name,
+.character-chip:not(.on) .character-count,
+.character-chip:not(.on) input[type=color] {
+  opacity: 0.55;
+}
+
+.character-chip:focus-visible {
+  outline: 2px solid #333;
+  outline-offset: 1px;
+}
+
+.character-chip input[type=color] {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: none;
+  border-radius: 3px;
+  background: none;
+  cursor: pointer;
+}
+
+.character-chip input[type=color]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.character-chip input[type=color]::-webkit-color-swatch {
+  border: none;
+  border-radius: 3px;
+}
+
+.character-chip input[type=color]::-moz-color-swatch {
+  border: none;
+  border-radius: 3px;
+}
+
+.character-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.character-count {
+  color: #999;
+}
+
+/* ---- Parchment script window ----------------------------------------------- */
+
+.script-window {
+  position: fixed;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  /* Resizable from the corner, within limits. */
+  width: 440px;
+  height: 460px;
+  min-width: 300px;
+  min-height: 220px;
+  max-width: min(820px, 90vw);
+  max-height: 85vh;
+  resize: both;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at center, #f8f0da 0%, #f1e3c2 70%, #e6d2a6 100%);
+  border: 3px double #8a6a3a;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(60, 40, 10, 0.35);
+  color: #2b2118;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+.script-window.dragging {
+  box-shadow: 0 12px 32px rgba(60, 40, 10, 0.45);
+}
+
+.script-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 12px 6px;
+  border-bottom: 1px solid #c9ad7a;
+  cursor: move;
+  user-select: none;
+  touch-action: none;   /* let pointer events drive the drag on touch screens */
+}
+
+.script-header-text {
+  flex: 1;
+}
+
+.script-title {
+  font-size: 15px;
+  font-weight: bold;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}
+
+.script-subtitle {
+  font-size: 12px;
+  font-style: italic;
+  color: #6b5a3e;
+}
+
+.script-close {
+  padding: 0 4px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  line-height: 1;
+  color: #6b5a3e;
+}
+
+.script-close:hover {
+  background: none;
+  color: #2b2118;
+}
+
+.script-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 8px 18px 16px;
+  font-size: 14px;
+  line-height: 1.45;
+  /* A slim parchment-colored scrollbar with no track or outline. */
+  scrollbar-width: thin;
+  scrollbar-color: #c4a774 transparent;
+}
+
+.script-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.script-body::-webkit-scrollbar-track {
+  background: transparent;
+  border: none;
+}
+
+.script-body::-webkit-scrollbar-thumb {
+  background: #c4a774;
+  border: none;
+  border-radius: 4px;
+}
+
+.script-scene {
+  margin: 10px 0 8px;
+  text-align: center;
+}
+
+.script-scene-label {
+  font-variant: small-caps;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+.script-scene-place {
+  font-style: italic;
+  font-size: 13px;
+  color: #6b5a3e;
+}
+
+.script-direction {
+  margin: 6px 0 6px 64px;
+  font-style: italic;
+  color: #6b5a3e;
+}
+
+.script-speech {
+  margin: 6px 0;
+  padding-left: 10px;
+  border-left: 3px solid var(--speech-color, transparent);
+}
+
+.script-speaker {
+  font-variant: small-caps;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+}
+
+.script-line {
+  padding-left: 20px;
+}
+
+.script-inline-direction {
+  font-style: italic;
+  color: #6b5a3e;
+}
+
+.script-empty {
+  padding: 16px 0;
+  font-style: italic;
+  color: #6b5a3e;
+  text-align: center;
+}
+
+</style>
+<header class="page-header">
+  <h1>Visualizing Shakespeare</h1>
+  <p class="tagline">Who speaks when, play by play, act by act</p>
+</header>
+<main>
+  <section class="panel" aria-label="Presets across plays">
+    <div class="panel-header">
+      <span class="section-label">Presets across plays</span>
+      <div id="global-presets" class="preset-bar"></div>
+    </div>
+    <div id="preset-legend"></div>
+  </section>
+  <section class="panel" aria-label="Timelines">
+    <div class="panel-header">
+      <span class="section-label">Timelines</span>
+      <select id="play-select" aria-label="Play in the selected timeline"></select>
+      <button id="add-timeline" type="button">+ Add timeline</button>
+      <div id="view-switch" class="view-switch" role="group" aria-label="Timeline view">
+        <button type="button" data-mode="magnify" class="active" aria-pressed="true">Magnify</button>
+        <button type="button" data-mode="parchment" aria-pressed="false">Parchment</button>
+      </div>
+      <span class="spacer"></span>
+      <button id="reset-view" type="button" title="Back to the starting view: one timeline, default colors, Magnify">Reset view</button>
+    </div>
+    <div id="play-presets" class="preset-bar"></div>
+    <div id="timeline"></div>
+    <div id="character-panel"></div>
+  </section>
+</main>
+<footer class="page-footer">
+  Click a timeline's title to select it (click again to deselect) · Magnify: hover to enlarge, shift-click to lock ·
+  Parchment: click a bar to read the script, drag the highlight's edges to read more
+</footer>
+<script src="js/d3.v7.min.js"></script>
+<script src="js/playText.js"></script>
+<script src="js/tooltip.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/characterPanel.js"></script>
+<script src="js/presets.js"></script>
+<script src="js/scriptView.js"></script>
+<!-- <script src="js/topojson.v1.min.js"></script> -->
+<script>
+
+var title = d3.select("h1")
+    .text("Visualizing Shakespeare");
+
+const DEFAULT_PLAY = "romeojuliet";
+const STAGE_DIRECTION_ID = "xxx";
+const UNHIGHLIGHTED_COLOR = "#cccccc";
+
+// Starting colors for plays that have hand-picked ones; other plays start
+// with their two biggest speakers highlighted.
+const STARTING_COLORS = {
+  romeojuliet: [["romeo", "#2b8cbe"], ["juliet", "#f768a1"]]
+};
+
+
+// The tables quote fields with "~" instead of '"'. Escape real quotes, then
+// turn the tildes into standard CSV quotes.
+function loadTildeText(path) {
+  return d3.text(path).then(rawText => rawText
+    .replace(/"/g, '""')
+    .replace(/~/g, '"'));
+}
+
+Promise.all([
+  loadTildeText("filtered_tables/paragraphs").then(text => d3.csvParse(text, d3.autoType)),
+  loadTildeText("filtered_tables/characters").then(text => d3.csvParse(text)),
+  // The chapters header row is malformed ("~Section~~~"), so read columns by position.
+  loadTildeText("filtered_tables/chapters").then(text => d3.csvParseRows(text)
+    .slice(1)
+    .map(r => ({ WorkID: r[1], Section: r[3], Chapter: r[4], Description: r[5] }))),
+  loadTildeText("filtered_tables/works").then(text => d3.csvParse(text))
+]).then(function([paragraphs, characters, chapters, works]) {
+    ready(null, paragraphs, characters, chapters, works);
+}).catch(function(error) {
+    ready(error);
+});
+
+
+
+function ready(error, paragraphs, characters, chapters, works) {
+  if (error) throw error;
+
+  const normId = id => String(id ?? "").trim().toLowerCase();
+
+  const paragraphsByPlay = d3.group(paragraphs, d => d.WorkID);
+  // Some names are missing ("?") in the data; those fall back to the ID.
+  const nameById = new Map(characters
+    .filter(c => c.CharName && c.CharName !== "?")
+    .map(c => [normId(c.CharID), c.CharName]));
+
+  // Per-play highlighted characters: Map<workId, Map<charId, color>>.
+  const colorsByPlay = new Map();
+  // Per-play speech colors set by some presets (prose/verse, Viola/Cesario):
+  // Map<workId, (row) => color | undefined>. They win over character colors.
+  const rowColorsByPlay = new Map();
+
+  function colorFor(charId, workId, row) {
+    const rowColor = row && rowColorsByPlay.get(workId)?.(row);
+    if (rowColor) return rowColor;
+    return colorsByPlay.get(workId)?.get(normId(charId)) ?? UNHIGHLIGHTED_COLOR;
+  }
+
+  // Characters with at least one speech in the play, most bars first.
+  function castFor(workId) {
+    const rows = paragraphsByPlay.get(workId) ?? [];
+    return d3.rollups(rows.filter(r => normId(r.CharID) !== STAGE_DIRECTION_ID),
+                      v => v.length, r => normId(r.CharID))
+      .map(([id, count]) => ({ id, name: nameById.get(id) ?? id, count }))
+      .sort((a, b) => b.count - a.count);
+  }
+
+  function defaultColors(workId) {
+    const preset = STARTING_COLORS[workId];
+    if (preset) return new Map(preset);
+    return new Map(castFor(workId).slice(0, 2).map((c, i) => [c.id, d3.schemeTableau10[i]]));
+  }
+
+  // Plays that have paragraphs, sorted by title.
+  const plays = works
+    .filter(w => paragraphsByPlay.has(w.WorkID))
+    .sort((a, b) => d3.ascending(a.Title, b.Title));
+  const titleById = new Map(plays.map(w => [w.WorkID, w.Title]));
+
+  // The stacked timelines, top to bottom; the active one drives the dropdown
+  // and the character menu.
+  let stack = [DEFAULT_PLAY];
+  let activeIndex = 0;
+
+  const playText = createPlayText({ characters, chapters });
+  const tooltip = createTimelineTooltip({ playText, colorFor });
+
+  // The full original text (stage directions included) for the parchment
+  // script window. Large, so it is only loaded the first time it is needed.
+  // Each paragraph is linked to its timeline row so speech-level colors match.
+  let scriptPromise = null;
+  function loadScript() {
+    scriptPromise = scriptPromise ?? loadTildeText("tables/Paragraphs.csv")
+      .then(text => d3.csvParse(text, d3.autoType))
+      .then(all => {
+        const timelineRowById = new Map(paragraphs.map(r => [String(r.ParagraphID), r]));
+        const byPlay = d3.group(all.filter(p => paragraphsByPlay.has(p.WorkID)), p => p.WorkID);
+        byPlay.forEach(list => {
+          list.forEach(p => { p.timelineRow = timelineRowById.get(String(p.ParagraphID)); });
+          list.sort((a, b) => a.ParagraphNum - b.ParagraphNum);
+        });
+        return byPlay;
+      });
+    return scriptPromise;
+  }
+
+  const scriptView = createScriptView({
+    playText,
+    colorFor,
+    loadScript,
+    titleFor: workId => titleById.get(workId) ?? workId,
+    onClose: () => { timeline.clearRange(); scriptView.hide(); }
+  });
+
+  const timeline = createTimeline({
+    container: "#timeline",
+    detail: "#character-panel",   // opens under the active timeline
+    tooltip,
+    colorFor,
+    // Parchment view: show the highlighted section as script.
+    onRangeChange: section => (section ? scriptView.show(section) : scriptView.hide()),
+    // Clicking the selected timeline's title again deselects it.
+    onSelect: i => { activeIndex = i === activeIndex ? -1 : i; render(); },
+    onRemove: i => {
+      if (stack.length <= 1) return;
+      stack.splice(i, 1);
+      if (activeIndex === i) activeIndex = -1;
+      else if (activeIndex > i) activeIndex -= 1;
+      render();
+    }
+  });
+  const panel = createCharacterPanel({
+    container: "#character-panel",
+    onChange: () => {
+      // Editing characters by hand drops speech-level colors for this play.
+      if (activeIndex >= 0) rowColorsByPlay.delete(stack[activeIndex]);
+      timeline.recolor();
+      scriptView.refresh();
+    }
+  });
+
+  // ---- Presets ---------------------------------------------------------------
+
+  const presets = createPresets({ paragraphsByPlay, plays });
+  let activePresetId = null;
+  let activeLegend = [];
+
+  function applyPreset(preset, scope) {
+    const result = preset.apply();
+
+    if (scope === "global") {
+      result.colors.forEach((map, workId) => colorsByPlay.set(workId, map));
+      rowColorsByPlay.clear();
+      result.rowColors.forEach((rule, workId) => rule && rowColorsByPlay.set(workId, rule));
+      if (result.stack?.length) {
+        stack = result.stack.slice().sort((a, b) =>
+          d3.ascending(titleById.get(a), titleById.get(b)));
+        activeIndex = 0;
+      }
+    } else {
+      result.colors.forEach((map, workId) => colorsByPlay.set(workId, map));
+      result.rowColors.forEach((rule, workId) => {
+        if (rule) rowColorsByPlay.set(workId, rule);
+        else rowColorsByPlay.delete(workId);
+      });
+    }
+
+    activePresetId = preset.id;
+    activeLegend = preset.legend;
+    render();
+  }
+
+  function resetColors() {
+    colorsByPlay.clear();
+    rowColorsByPlay.clear();
+    activePresetId = null;
+    activeLegend = [];
+    render();
+  }
+
+  function renderPresetBars() {
+    const globalBar = d3.select("#global-presets");
+    globalBar.selectAll("*").remove();
+    presets.global.forEach(p => {
+      globalBar.append("button")
+        .attr("type", "button")
+        .classed("active", p.id === activePresetId)
+        .text(p.label)
+        .on("click", () => applyPreset(p, "global"));
+    });
+    globalBar.append("button")
+      .attr("type", "button")
+      .text("Reset colors")
+      .on("click", resetColors);
+
+    const legend = d3.select("#preset-legend");
+    legend.selectAll("*").remove();
+    activeLegend.forEach(item => {
+      const entry = legend.append("span");
+      entry.append("span").attr("class", "legend-swatch").style("background", item.color);
+      entry.append("span").text(item.label);
+    });
+
+    const active = stack[activeIndex];
+    const playPresets = active ? presets.forPlay(active) : [];
+    const playBar = d3.select("#play-presets");
+    playBar.selectAll("*").remove();
+    playBar.style("display", playPresets.length ? null : "none");
+    if (playPresets.length) {
+      playBar.append("span").attr("class", "preset-bar-label")
+        .text(`Presets for ${titleById.get(active) ?? active}:`);
+      playPresets.forEach(p => {
+        playBar.append("button")
+          .attr("type", "button")
+          .classed("active", p.id === activePresetId)
+          .text(p.label)
+          .on("click", () => applyPreset(p, "play"));
+      });
+    }
+  }
+
+  const playSelect = d3.select("#play-select");
+
+  function render() {
+    stack.forEach(workId => {
+      if (!colorsByPlay.has(workId)) colorsByPlay.set(workId, defaultColors(workId));
+    });
+
+    // Fill the character menu first: the timeline makes room for its height
+    // under the active row. With no timeline selected the dropdown has
+    // nothing to change, so it shows a prompt instead.
+    if (activeIndex >= stack.length) activeIndex = -1;
+    const active = stack[activeIndex];
+    playSelect.property("disabled", !active).property("value", active ?? "");
+    if (active) panel.setPlay(castFor(active), colorsByPlay.get(active), titleById.get(active));
+
+    timeline.draw(stack.map(workId => ({
+      workId,
+      title: titleById.get(workId) ?? workId,
+      rows: paragraphsByPlay.get(workId) ?? []
+    })), activeIndex);
+    scriptView.refresh();
+    renderPresetBars();
+  }
+
+  // Magnify (fisheye) or Parchment (highlight a section to read its script).
+  const viewButtons = d3.selectAll("#view-switch button");
+  viewButtons.on("click", function () {
+    const mode = this.dataset.mode;
+    viewButtons
+      .classed("active", function () { return this.dataset.mode === mode; })
+      .attr("aria-pressed", function () { return this.dataset.mode === mode; });
+    timeline.setMode(mode);
+    if (mode === "magnify") scriptView.hide();
+    // Start fetching the full script early so the first click is quick.
+    if (mode === "parchment") loadScript();
+  });
+
+  // Dropdown: change the play shown in the selected timeline.
+  playSelect.on("change", function () {
+    if (activeIndex < 0 || !this.value) return;
+    stack[activeIndex] = this.value;
+    render();
+  });
+  playSelect.append("option")
+    .attr("value", "")
+    .property("disabled", true)
+    .text("Select a timeline…");
+  playSelect.selectAll("option.play")
+    .data(plays)
+    .join("option")
+    .attr("class", "play")
+    .attr("value", d => d.WorkID)
+    .text(d => d.Title);
+
+  // Back to the starting view: one timeline, default colors, Magnify.
+  d3.select("#reset-view").on("click", () => {
+    stack = [DEFAULT_PLAY];
+    activeIndex = 0;
+    colorsByPlay.clear();
+    rowColorsByPlay.clear();
+    activePresetId = null;
+    activeLegend = [];
+    d3.select('#view-switch [data-mode="magnify"]').dispatch("click");
+    render();
+  });
+
+  // Add a timeline below the others with the first play not already stacked.
+  d3.select("#add-timeline").on("click", () => {
+    const next = plays.find(w => !stack.includes(w.WorkID)) ?? plays[0];
+    stack.push(next.WorkID);
+    activeIndex = stack.length - 1;
+    render();
+  });
+
+  render();
+}
+
+</script>
+
