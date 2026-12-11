@@ -139,6 +139,14 @@ select {
   cursor: pointer;
 }
 
+/* Undo / Redo in the timeline's card: plain, and faded when there is
+   nothing to undo or redo. */
+.history-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+  background: #fff;
+}
+
 select:disabled {
   color: #999;
   cursor: default;
@@ -162,7 +170,7 @@ select:disabled {
 }
 
 #preset-legend:empty::before {
-  content: "Pick a preset to color characters across every play, or choose colors per play below.";
+  content: "Pick a preset to color characters across all plays.";
   color: #999;
 }
 
@@ -175,8 +183,11 @@ select:disabled {
   vertical-align: -1px;
 }
 
+/* Presets for the selected play sit in its card, under the timeline. */
 #play-presets {
-  margin-bottom: 6px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
 }
 
 .preset-bar-label {
@@ -184,7 +195,120 @@ select:disabled {
   color: var(--muted);
 }
 
+/* Presets the user saved: one dashed pill holding the name and × to delete.
+   Double-clicking the name turns it into a text field to rename it. */
+.custom-preset {
+  display: inline-flex;
+  overflow: hidden;
+  border: 1px dashed var(--control-border);
+  border-radius: 14px;
+  background: #fff;
+}
+
+.custom-preset.active {
+  border-style: solid;
+  border-color: #333;
+}
+
+.custom-preset:focus-within:not(.active) {
+  border-style: solid;
+  border-color: var(--accent);
+}
+
+/* The pill draws the outline; its parts are flat. */
+.custom-preset > button,
+.custom-preset > .rename-input {
+  border: none;
+  border-radius: 0;
+}
+
+.custom-preset > button:focus-visible {
+  outline-offset: -2px;
+}
+
+.custom-preset > .rename-input {
+  box-sizing: content-box;
+  padding: 3px 11px;
+  background: #fff;
+  color: #333;
+  font: inherit;
+  font-size: 12px;
+  line-height: normal;
+  outline: none;
+}
+
+.custom-preset > .delete-preset {
+  padding: 3px 9px 3px 7px;
+  border-left: 1px solid var(--rule);
+  color: #999;
+}
+
+.custom-preset.active > .delete-preset {
+  border-left-color: #333;
+}
+
+.custom-preset > .delete-preset:hover {
+  color: #a3402a;
+}
+
+.save-preset {
+  border-style: dashed;
+  color: var(--accent);
+}
+
+.save-form {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.save-form input {
+  width: 160px;
+  padding: 3px 9px;
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  font: inherit;
+  font-size: 12px;
+}
+
+.save-form input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 111, 216, 0.2);
+}
+
 /* ---- Timeline -------------------------------------------------------------- */
+
+/* Instructions for the current view: one box per gesture. */
+.hint-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 4px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: #faf9f6;
+  color: #444;
+  font-size: 12px;
+}
+
+.hint kbd {
+  padding: 1px 6px;
+  border: 1px solid #cfc8ba;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: #fff;
+  color: #222;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+}
 
 /* The svg has its own 16px side margins; pull it out so its bars line up
    with the panel's content edge. */
@@ -197,7 +321,139 @@ select:disabled {
   display: inline-flex;
   border: 1px solid var(--control-border);
   border-radius: 14px;
-  overflow: hidden;
+}
+
+/* Round the outer corners on the buttons (not overflow: hidden on the
+   group, which would clip their tooltips). */
+.view-switch button:first-child {
+  border-radius: 14px 0 0 14px;
+}
+
+.view-switch button:last-child {
+  border-radius: 0 14px 14px 0;
+}
+
+/* Reset buttons: set apart from the regular controls, always on the right. */
+.reset-button {
+  border-color: #d9a093;
+  background: #fff6f3;
+  color: #a3402a;
+  font-weight: 600;
+}
+
+.reset-button:hover {
+  border-color: #c0583f;
+  background: #fde8e2;
+}
+
+/* Tooltips near the right edge open leftwards so they stay on screen. */
+.reset-button[data-tip]::after {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+
+/* "+ Add timeline | ▾": add the next play, or pick one from a menu. */
+.split-button {
+  position: relative;
+  display: inline-flex;
+}
+
+.split-button > button:first-child {
+  border-radius: 14px 0 0 14px;
+}
+
+.split-button > button + button {
+  margin-left: -1px;
+  padding: 3px 8px;
+  border-radius: 0 14px 14px 0;
+}
+
+.split-button.open [data-tip]::after {
+  display: none;   /* the menu replaces the tooltip */
+}
+
+.add-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 25;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(180px, auto));
+  gap: 2px 8px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.add-menu[hidden] {
+  display: none;
+}
+
+.add-menu-label {
+  grid-column: 1 / -1;
+  padding: 2px 6px 6px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.add-menu button {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  background: none;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.add-menu button:hover,
+.add-menu button:focus-visible {
+  background: var(--control-hover);
+  outline: none;
+}
+
+.add-menu button:disabled {
+  color: #aaa;
+  cursor: default;
+  background: none;
+}
+
+/* Small tooltips for toolbar controls: data-tip="…" shows below on hover
+   or keyboard focus, after a short delay. */
+[data-tip] {
+  position: relative;
+}
+
+[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  z-index: 30;
+  transform: translateX(-50%);
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #333;
+  color: #fff;
+  font-size: 11px;
+  font-weight: normal;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+
+[data-tip]:hover::after,
+[data-tip]:focus-visible::after {
+  opacity: 1;
+  transition-delay: 0.35s;
 }
 
 .view-switch button {
@@ -220,7 +476,7 @@ select:disabled {
 
 .character-panel-header {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 12px;
   margin-bottom: 8px;
 }
@@ -228,6 +484,30 @@ select:disabled {
 .character-panel-title {
   font-weight: bold;
   font-size: 13px;
+}
+
+/* The play dropdown is the selected timeline's title. It is styled as
+   title text with a caret, so it fits the title line exactly instead of
+   spilling onto the bars or the outline. */
+#play-select {
+  z-index: 1;
+  box-sizing: border-box;
+  height: 16px;
+  margin: 0;
+  padding: 0 16px 0 0;
+  border: none;
+  border-radius: 3px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='5'%3E%3Cpath d='M0 0h8L4 5z' fill='%231f4fb4'/%3E%3C/svg%3E") no-repeat right 4px center;
+  color: #1f4fb4;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 16px;
+}
+
+#play-select:hover {
+  background-color: #e3ebfb;
 }
 
 .character-panel-hint {
@@ -472,36 +752,45 @@ select:disabled {
     <div class="panel-header">
       <span class="section-label">Presets across plays</span>
       <div id="global-presets" class="preset-bar"></div>
+      <span class="spacer"></span>
+      <button id="reset-colors" type="button" class="reset-button" data-tip="Clear all character colors">↺ Reset colors</button>
     </div>
     <div id="preset-legend"></div>
   </section>
   <section class="panel" aria-label="Timelines">
     <div class="panel-header">
       <span class="section-label">Timelines</span>
-      <select id="play-select" aria-label="Play in the selected timeline"></select>
-      <button id="add-timeline" type="button">+ Add timeline</button>
+      <div id="add-group" class="split-button">
+        <button id="add-timeline" type="button" data-tip="Add the next play, aligned by act">+ Add timeline</button>
+        <button id="add-choose" type="button" aria-haspopup="menu" aria-expanded="false"
+                aria-label="Choose which play to add" data-tip="Choose which play to add">▾</button>
+        <div id="add-menu" class="add-menu" role="menu" hidden></div>
+      </div>
       <div id="view-switch" class="view-switch" role="group" aria-label="Timeline view">
-        <button type="button" data-mode="magnify" class="active" aria-pressed="true">Magnify</button>
-        <button type="button" data-mode="parchment" aria-pressed="false">Parchment</button>
+        <button type="button" data-mode="magnify" class="active" aria-pressed="true" data-tip="Click the timeline to zoom where you point">Magnify</button>
+        <button type="button" data-mode="parchment" aria-pressed="false" data-tip="Click a bar to read that passage">Parchment</button>
       </div>
       <span class="spacer"></span>
-      <button id="reset-view" type="button" title="Back to the starting view: one timeline, default colors, Magnify">Reset view</button>
+      <button id="reset-view" type="button" class="reset-button" data-tip="One timeline, default colors">↺ Reset view</button>
     </div>
+    <div id="timeline-hints"></div>
     <div id="play-presets" class="preset-bar"></div>
     <div id="timeline"></div>
+    <select id="play-select" aria-label="Play in the selected timeline" title="Show a different play in this timeline"></select>
     <div id="character-panel"></div>
   </section>
 </main>
 <footer class="page-footer">
-  Click a timeline's title to select it (click again to deselect) · Magnify: hover to enlarge, shift-click to lock ·
-  Parchment: click a bar to read the script, drag the highlight's edges to read more
+  Visualizing Shakespeare · speeches from the plays' full texts, colored by speaker
 </footer>
 <script src="js/d3.v7.min.js"></script>
 <script src="js/playText.js"></script>
 <script src="js/tooltip.js"></script>
 <script src="js/timeline.js"></script>
 <script src="js/characterPanel.js"></script>
+<script src="js/dataFixes.js"></script>
 <script src="js/presets.js"></script>
+<script src="js/customPresets.js"></script>
 <script src="js/scriptView.js"></script>
 <!-- <script src="js/topojson.v1.min.js"></script> -->
 <script>
@@ -546,6 +835,7 @@ Promise.all([
 
 function ready(error, paragraphs, characters, chapters, works) {
   if (error) throw error;
+  applyDataFixes({ paragraphs, characters });
 
   const normId = id => String(id ?? "").trim().toLowerCase();
 
@@ -557,7 +847,7 @@ function ready(error, paragraphs, characters, chapters, works) {
 
   // Per-play highlighted characters: Map<workId, Map<charId, color>>.
   const colorsByPlay = new Map();
-  // Per-play speech colors set by some presets (prose/verse, Viola/Cesario):
+  // Per-play speech colors set by some presets (Viola/Cesario):
   // Map<workId, (row) => color | undefined>. They win over character colors.
   const rowColorsByPlay = new Map();
 
@@ -626,10 +916,20 @@ function ready(error, paragraphs, characters, chapters, works) {
   const timeline = createTimeline({
     container: "#timeline",
     detail: "#character-panel",   // opens under the active timeline
+    titleControl: "#play-select", // the active timeline's title is this dropdown
+    hints: "#timeline-hints",     // boxed instructions for the current view
     tooltip,
     colorFor,
     // Parchment view: show the highlighted section as script.
-    onRangeChange: section => (section ? scriptView.show(section) : scriptView.hide()),
+    onRangeChange: section => {
+      if (!section) return scriptView.hide();
+      scriptView.show(section);
+      // Reading a timeline in Parchment selects it. Wait for the click or
+      // drag to finish: redrawing mid-drag would drop the brush.
+      if (section.final && section.trackIndex !== activeIndex) {
+        setTimeout(() => { activeIndex = section.trackIndex; render(); });
+      }
+    },
     // Clicking the selected timeline's title again deselects it.
     onSelect: i => { activeIndex = i === activeIndex ? -1 : i; render(); },
     onRemove: i => {
@@ -642,6 +942,13 @@ function ready(error, paragraphs, characters, chapters, works) {
   });
   const panel = createCharacterPanel({
     container: "#character-panel",
+    onBeforeChange: () => {
+      if (activeIndex < 0) return;
+      pushUndo(stack[activeIndex], snapshot(stack[activeIndex]));
+      updateHistoryButtons();
+    },
+    onUndo: () => activeIndex >= 0 && undo(stack[activeIndex]),
+    onRedo: () => activeIndex >= 0 && redo(stack[activeIndex]),
     onChange: () => {
       // Editing characters by hand drops speech-level colors for this play.
       if (activeIndex >= 0) rowColorsByPlay.delete(stack[activeIndex]);
@@ -649,26 +956,150 @@ function ready(error, paragraphs, characters, chapters, works) {
       scriptView.refresh();
     }
   });
+  // The selected play's presets go in its card, between the card's header
+  // and the character chips, so they sit right under the timeline.
+  const panelHeader = document.querySelector("#character-panel .character-panel-header");
+  panelHeader.after(document.querySelector("#play-presets"));
 
   // ---- Presets ---------------------------------------------------------------
 
   const presets = createPresets({ paragraphsByPlay, plays });
+  // Presets the user saves, kept in localStorage.
+  const customPresets = createCustomPresets({
+    nameFor: charId => nameById.get(normId(charId)) ?? charId
+  });
   let activePresetId = null;
   let activeLegend = [];
 
+  // What a play looked like before its first play preset, so clicking the
+  // applied play preset again can put it back: Map<workId, snapshot>.
+  // Switching between play presets keeps the first snapshot.
+  const beforePlayPreset = new Map();
+
+  // ---- Undo / redo, per play ---------------------------------------------------
+  //
+  // Each play keeps its own history of coloring steps, so undo on one timeline
+  // never touches another. A step is a snapshot of the play's coloring taken
+  // just before a change.
+
+  const HISTORY_LIMIT = 50;
+  const history = new Map();   // workId -> { undo: [snapshot], redo: [snapshot] }
+
+  function historyFor(workId) {
+    if (!history.has(workId)) history.set(workId, { undo: [], redo: [] });
+    return history.get(workId);
+  }
+
+  function snapshot(workId) {
+    return {
+      colors: new Map(colorsByPlay.get(workId) ?? defaultColors(workId)),
+      rowRule: rowColorsByPlay.get(workId),
+      before: beforePlayPreset.get(workId),
+      presetId: activePresetId,
+      legend: activeLegend
+    };
+  }
+
+  function sameColoring(a, b) {
+    if (a.rowRule !== b.rowRule || a.colors.size !== b.colors.size) return false;
+    for (const [id, color] of a.colors) if (b.colors.get(id) !== color) return false;
+    return true;
+  }
+
+  function pushUndo(workId, snap) {
+    const h = historyFor(workId);
+    h.undo.push(snap);
+    if (h.undo.length > HISTORY_LIMIT) h.undo.shift();
+    h.redo = [];
+  }
+
+  // Run a change to several plays as one step for each play it actually
+  // recolors.
+  function recordChange(workIds, change) {
+    const before = [...new Set(workIds)].map(w => [w, snapshot(w)]);
+    change();
+    before.forEach(([w, snap]) => { if (!sameColoring(snap, snapshot(w))) pushUndo(w, snap); });
+    updateHistoryButtons();
+  }
+
+  function restore(workId, snap) {
+    colorsByPlay.set(workId, new Map(snap.colors));
+    if (snap.rowRule) rowColorsByPlay.set(workId, snap.rowRule);
+    else rowColorsByPlay.delete(workId);
+    if (snap.before) beforePlayPreset.set(workId, snap.before);
+    else beforePlayPreset.delete(workId);
+    activePresetId = snap.presetId;
+    activeLegend = snap.legend;
+    render();
+  }
+
+  function undo(workId) {
+    const h = historyFor(workId);
+    if (!h.undo.length) return;
+    h.redo.push(snapshot(workId));
+    restore(workId, h.undo.pop());
+  }
+
+  function redo(workId) {
+    const h = historyFor(workId);
+    if (!h.redo.length) return;
+    h.undo.push(snapshot(workId));
+    restore(workId, h.redo.pop());
+  }
+
+  function updateHistoryButtons() {
+    const h = activeIndex >= 0 ? history.get(stack[activeIndex]) : null;
+    panel.setHistory({ canUndo: !!h?.undo.length, canRedo: !!h?.redo.length });
+  }
+
+  // ⌘Z / Ctrl+Z undoes on the selected timeline; ⇧⌘Z or Ctrl+Y redoes. Text
+  // fields keep their own undo.
+  document.addEventListener("keydown", event => {
+    if (activeIndex < 0 || !(event.metaKey || event.ctrlKey)) return;
+    if (event.target.closest?.("input[type=text], textarea")) return;
+    const key = event.key.toLowerCase();
+    if (key === "z" && !event.shiftKey) undo(stack[activeIndex]);
+    else if ((key === "z" && event.shiftKey) || key === "y") redo(stack[activeIndex]);
+    else return;
+    event.preventDefault();
+  });
+
+  // Plays a change across plays can recolor: every play, so each timeline can
+  // undo its own part.
+  const allPlayIds = () => plays.map(w => w.WorkID);
+
   function applyPreset(preset, scope) {
+    const affected = scope === "global" ? allPlayIds() : [...preset.apply().colors.keys()];
+    recordChange(affected, () => applyPresetNow(preset, scope));
+  }
+
+  function applyPresetNow(preset, scope) {
     const result = preset.apply();
 
     if (scope === "global") {
+      beforePlayPreset.clear();
+      // Plays a saved preset does not mention start uncolored, as with the
+      // built-in presets.
+      if (preset.custom) plays.forEach(w => colorsByPlay.set(w.WorkID, new Map()));
       result.colors.forEach((map, workId) => colorsByPlay.set(workId, map));
       rowColorsByPlay.clear();
       result.rowColors.forEach((rule, workId) => rule && rowColorsByPlay.set(workId, rule));
-      if (result.stack?.length) {
-        stack = result.stack.slice().sort((a, b) =>
-          d3.ascending(titleById.get(a), titleById.get(b)));
+      const kept = result.stack?.filter(w => titleById.has(w));
+      if (kept?.length) {
+        stack = result.keepOrder ? kept
+          : kept.sort((a, b) => d3.ascending(titleById.get(a), titleById.get(b)));
         activeIndex = 0;
       }
     } else {
+      result.colors.forEach((_, workId) => {
+        if (beforePlayPreset.has(workId)) return;
+        beforePlayPreset.set(workId, {
+          colors: new Map(colorsByPlay.get(workId) ?? defaultColors(workId)),
+          rowRule: rowColorsByPlay.get(workId),
+          presetId: activePresetId,
+          legend: activeLegend
+        });
+      });
       result.colors.forEach((map, workId) => colorsByPlay.set(workId, map));
       result.rowColors.forEach((rule, workId) => {
         if (rule) rowColorsByPlay.set(workId, rule);
@@ -681,7 +1112,32 @@ function ready(error, paragraphs, characters, chapters, works) {
     render();
   }
 
+  // Undo a play preset: the play gets back the colors it had before.
+  function removePlayPreset(workId) {
+    recordChange([workId], () => removePlayPresetNow(workId));
+  }
+
+  function removePlayPresetNow(workId) {
+    const before = beforePlayPreset.get(workId);
+    beforePlayPreset.delete(workId);
+    if (before) {
+      // A copy: the character menu edits the map in place, and the saved one
+      // may also sit in the undo history.
+      colorsByPlay.set(workId, new Map(before.colors));
+      if (before.rowRule) rowColorsByPlay.set(workId, before.rowRule);
+      else rowColorsByPlay.delete(workId);
+    }
+    activePresetId = before?.presetId ?? null;
+    activeLegend = before?.legend ?? [];
+    render();
+  }
+
   function resetColors() {
+    recordChange(allPlayIds(), resetColorsNow);
+  }
+
+  function resetColorsNow() {
+    beforePlayPreset.clear();
     colorsByPlay.clear();
     rowColorsByPlay.clear();
     activePresetId = null;
@@ -689,20 +1145,136 @@ function ready(error, paragraphs, characters, chapters, works) {
     render();
   }
 
+  // Save the current colors as a new preset. Across plays it keeps every
+  // stacked timeline and its colors; for one play, only that play's colors.
+  function savePreset(label, scope) {
+    const active = stack[activeIndex];
+    const workIds = scope === "global" ? stack : [active];
+    const colors = new Map(workIds.map(w => [w, colorsByPlay.get(w) ?? new Map()]));
+    const { preset, persisted } = customPresets.save({ label, scope, colors, stack });
+    if (!persisted) alert("Saved for this visit only: the browser would not store it.");
+    activePresetId = preset.id;
+    activeLegend = preset.legend;
+    render();
+  }
+
+  // "+ Save" swaps itself for a name field; Enter saves, Escape cancels.
+  function addSaveControl(bar, scope, label, tip) {
+    const button = bar.append("button")
+      .attr("type", "button")
+      .attr("class", "save-preset")
+      .attr("data-tip", tip)
+      .text(label)
+      .on("click", () => {
+        button.style("display", "none");
+        const form = bar.append("form").attr("class", "save-form");
+        const input = form.append("input")
+          .attr("type", "text")
+          .attr("maxlength", 40)
+          .attr("placeholder", "Name this preset")
+          .attr("aria-label", "Preset name");
+        form.append("button").attr("type", "submit").text("Save");
+        form.append("button").attr("type", "button").text("Cancel").on("click", () => close());
+        const close = () => { form.remove(); button.style("display", null); };
+        form.on("submit", event => {
+          event.preventDefault();
+          const name = input.property("value").trim();
+          if (name) savePreset(name, scope);
+          else input.node().focus();
+        });
+        input.on("keydown", event => { if (event.key === "Escape") close(); });
+        input.node().focus();
+      });
+  }
+
+  // Double-clicking a saved preset turns its name into a text field in
+  // place. Enter or clicking away saves; Escape cancels.
+  function startRename(button, preset) {
+    const input = d3.select(button.parentNode)
+      .insert("input", () => button)
+      .attr("class", "rename-input")
+      .attr("type", "text")
+      .attr("maxlength", 40)
+      .attr("aria-label", "Preset name")
+      .property("value", preset.label);
+    d3.select(button).style("display", "none");
+    // Grow with the text so it looks like the name being edited.
+    const fit = () => input.style("width", `${Math.max(4, input.property("value").length + 1)}ch`);
+    fit();
+    let done = false;
+    const finish = save => {
+      if (done) return;
+      done = true;
+      const name = input.property("value").trim();
+      if (save && name && name !== preset.label) customPresets.rename(preset.id, name);
+      renderPresetBars();
+    };
+    input
+      .on("input", fit)
+      .on("keydown", event => {
+        if (event.key === "Enter") finish(true);
+        if (event.key === "Escape") finish(false);
+      })
+      .on("blur", () => finish(true));
+    input.node().focus();
+    input.node().select();
+  }
+
+  function addPresetButton(bar, preset, scope) {
+    const isActive = preset.id === activePresetId;
+    const parent = preset.custom
+      ? bar.append("span").attr("class", "custom-preset").classed("active", isActive)
+      : bar;
+    // A play preset that is applied comes off when clicked again.
+    const toggle = () => {
+      if (scope === "play" && preset.id === activePresetId) removePlayPreset(stack[activeIndex]);
+      else applyPreset(preset, scope);
+    };
+    const button = parent.append("button")
+      .attr("type", "button")
+      .classed("active", isActive)
+      .text(preset.label);
+    if (scope === "play" && isActive) button.attr("title", "Click to remove this preset");
+    if (!preset.custom) {
+      button.on("click", toggle);
+      return;
+    }
+    // Saved presets: a single click waits a moment, so a double-click can
+    // rename without applying first.
+    let pending = null;
+    button
+      .attr("title", scope === "play" && isActive
+        ? "Click to remove · double-click to rename"
+        : "Click to apply · double-click to rename")
+      .on("click", () => {
+        clearTimeout(pending);
+        pending = setTimeout(toggle, 250);
+      })
+      .on("dblclick", function () {
+        clearTimeout(pending);
+        startRename(this, preset);
+      });
+    parent.append("button")
+      .attr("type", "button")
+      .attr("class", "delete-preset")
+      .attr("aria-label", `Delete preset ${preset.label}`)
+      .attr("title", "Delete this preset")
+      .text("×")
+      .on("click", () => {
+        if (!confirm(`Delete the preset "${preset.label}"?`)) return;
+        customPresets.remove(preset.id);
+        if (activePresetId === preset.id) { activePresetId = null; activeLegend = []; }
+        renderPresetBars();
+      });
+  }
+
   function renderPresetBars() {
     const globalBar = d3.select("#global-presets");
     globalBar.selectAll("*").remove();
-    presets.global.forEach(p => {
-      globalBar.append("button")
-        .attr("type", "button")
-        .classed("active", p.id === activePresetId)
-        .text(p.label)
-        .on("click", () => applyPreset(p, "global"));
-    });
-    globalBar.append("button")
-      .attr("type", "button")
-      .text("Reset colors")
-      .on("click", resetColors);
+    presets.global.forEach(p => addPresetButton(globalBar, p, "global"));
+    customPresets.global.forEach(p => addPresetButton(globalBar, p, "global"));
+    addSaveControl(globalBar, "global", "+ Save current view as preset",
+      "Saves the timelines on screen and all character colors, to bring back later");
 
     const legend = d3.select("#preset-legend");
     legend.selectAll("*").remove();
@@ -712,25 +1284,33 @@ function ready(error, paragraphs, characters, chapters, works) {
       entry.append("span").text(item.label);
     });
 
+    // Presets for the selected play, built-in and saved, plus "+ Save".
     const active = stack[activeIndex];
-    const playPresets = active ? presets.forPlay(active) : [];
     const playBar = d3.select("#play-presets");
     playBar.selectAll("*").remove();
-    playBar.style("display", playPresets.length ? null : "none");
-    if (playPresets.length) {
-      playBar.append("span").attr("class", "preset-bar-label")
-        .text(`Presets for ${titleById.get(active) ?? active}:`);
-      playPresets.forEach(p => {
-        playBar.append("button")
-          .attr("type", "button")
-          .classed("active", p.id === activePresetId)
-          .text(p.label)
-          .on("click", () => applyPreset(p, "play"));
-      });
-    }
+    playBar.style("display", active ? null : "none");
+    if (!active) return;
+    playBar.append("span").attr("class", "preset-bar-label")
+      .text("Color presets:");
+    presets.forPlay(active).forEach(p => addPresetButton(playBar, p, "play"));
+    customPresets.forPlay(active).forEach(p => addPresetButton(playBar, p, "play"));
+    addSaveControl(playBar, "play", `+ Save current ${titleById.get(active) ?? active} colors as preset`,
+      "Saves this play's character colors as they are now, to bring back later");
   }
 
+  // The play dropdown stands in for the selected timeline's title.
   const playSelect = d3.select("#play-select");
+  // Size it to the chosen title, so the caret sits right after the name
+  // (a select is otherwise as wide as its longest option).
+  const measureContext = document.createElement("canvas").getContext("2d");
+  function fitPlaySelect() {
+    const node = playSelect.node();
+    const style = getComputedStyle(node);
+    measureContext.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+    const text = node.selectedOptions[0]?.textContent ?? "";
+    const padding = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+    node.style.width = `${Math.ceil(measureContext.measureText(text).width + padding + 2)}px`;
+  }
 
   function render() {
     stack.forEach(workId => {
@@ -738,12 +1318,15 @@ function ready(error, paragraphs, characters, chapters, works) {
     });
 
     // Fill the character menu first: the timeline makes room for its height
-    // under the active row. With no timeline selected the dropdown has
-    // nothing to change, so it shows a prompt instead.
+    // under the active row.
     if (activeIndex >= stack.length) activeIndex = -1;
     const active = stack[activeIndex];
-    playSelect.property("disabled", !active).property("value", active ?? "");
-    if (active) panel.setPlay(castFor(active), colorsByPlay.get(active), titleById.get(active));
+    if (active) {
+      playSelect.property("value", active);
+      fitPlaySelect();
+    }
+    if (active) panel.setPlay(castFor(active), colorsByPlay.get(active));
+    updateHistoryButtons();
 
     timeline.draw(stack.map(workId => ({
       workId,
@@ -773,10 +1356,6 @@ function ready(error, paragraphs, characters, chapters, works) {
     stack[activeIndex] = this.value;
     render();
   });
-  playSelect.append("option")
-    .attr("value", "")
-    .property("disabled", true)
-    .text("Select a timeline…");
   playSelect.selectAll("option.play")
     .data(plays)
     .join("option")
@@ -784,10 +1363,14 @@ function ready(error, paragraphs, characters, chapters, works) {
     .attr("value", d => d.WorkID)
     .text(d => d.Title);
 
+  d3.select("#reset-colors").on("click", resetColors);
+
   // Back to the starting view: one timeline, default colors, Magnify.
   d3.select("#reset-view").on("click", () => {
     stack = [DEFAULT_PLAY];
     activeIndex = 0;
+    history.clear();
+    beforePlayPreset.clear();
     colorsByPlay.clear();
     rowColorsByPlay.clear();
     activePresetId = null;
@@ -796,12 +1379,62 @@ function ready(error, paragraphs, characters, chapters, works) {
     render();
   });
 
-  // Add a timeline below the others with the first play not already stacked.
-  d3.select("#add-timeline").on("click", () => {
-    const next = plays.find(w => !stack.includes(w.WorkID)) ?? plays[0];
-    stack.push(next.WorkID);
+  // Add a timeline below the others and select it.
+  function addTimeline(workId) {
+    stack.push(workId);
     activeIndex = stack.length - 1;
     render();
+  }
+
+  // "+ Add timeline": the first play (by title) not already stacked.
+  d3.select("#add-timeline").on("click", () => {
+    const next = plays.find(w => !stack.includes(w.WorkID)) ?? plays[0];
+    addTimeline(next.WorkID);
+  });
+
+  // "▾": pick the play to add from a menu. Plays already stacked are shown
+  // but disabled.
+  const addGroup = d3.select("#add-group");
+  const addChoose = d3.select("#add-choose");
+  const addMenu = d3.select("#add-menu");
+
+  function closeAddMenu(focusButton) {
+    if (addMenu.property("hidden")) return;
+    addMenu.property("hidden", true);
+    addGroup.classed("open", false);
+    addChoose.attr("aria-expanded", "false");
+    if (focusButton) addChoose.node().focus();
+  }
+
+  function openAddMenu() {
+    addMenu.selectAll("*").remove();
+    addMenu.append("div").attr("class", "add-menu-label").text("Add a play");
+    plays.forEach(w => {
+      const stacked = stack.includes(w.WorkID);
+      addMenu.append("button")
+        .attr("type", "button")
+        .attr("role", "menuitem")
+        .property("disabled", stacked)
+        .attr("title", stacked ? "Already shown" : null)
+        .text(w.Title)
+        .on("click", () => {
+          closeAddMenu(false);
+          addTimeline(w.WorkID);
+        });
+    });
+    addMenu.property("hidden", false);
+    addGroup.classed("open", true);
+    addChoose.attr("aria-expanded", "true");
+    addMenu.select("button:not(:disabled)").node()?.focus();
+  }
+
+  addChoose.on("click", () => (addMenu.property("hidden") ? openAddMenu() : closeAddMenu(true)));
+  // Close on Escape or a click anywhere else.
+  addMenu.on("keydown", event => {
+    if (event.key === "Escape") closeAddMenu(true);
+  });
+  d3.select(document).on("click.add-menu", event => {
+    if (!addGroup.node().contains(event.target)) closeAddMenu(false);
   });
 
   render();

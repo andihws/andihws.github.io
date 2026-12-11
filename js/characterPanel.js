@@ -3,16 +3,24 @@
 // highlight, or use its swatch to pick a color. Chips flow in columns.
 //
 // Usage:
-//   const panel = createCharacterPanel({ container: "#character-panel", onChange });
+//   const panel = createCharacterPanel({ container: "#character-panel", onChange,
+//                                        onBeforeChange, onUndo, onRedo });
 //   panel.setPlay(cast, colors, title);
+//   panel.setHistory({ canUndo, canRedo });   // enables the Undo / Redo buttons
 //
 // `cast`     - [{ id, name, count }] for one play, most bars first
 // `colors`   - Map<id, color> holding only the highlighted characters. The panel
 //              edits this map in place, then calls onChange().
 // `title`    - optional play title shown in the header
 // `onChange` - called after any selection or color change
+// `onBeforeChange` - called just before one, so the change can be undone. A
+//              drag in the color picker is one change: it is reported on the
+//              first "input" event only.
+// `onUndo`, `onRedo` - called by the header's Undo and Redo buttons
 
-function createCharacterPanel({ container, onChange = () => {} }) {
+function createCharacterPanel({
+  container, onChange = () => {}, onBeforeChange = () => {}, onUndo = () => {}, onRedo = () => {}
+}) {
   const palette = d3.schemeTableau10;
 
   const root = d3.select(container).attr("class", "character-panel");
@@ -20,10 +28,26 @@ function createCharacterPanel({ container, onChange = () => {} }) {
   const header = root.append("div").attr("class", "character-panel-header");
   const titleEl = header.append("span").attr("class", "character-panel-title").text("Characters");
   header.append("span").attr("class", "character-panel-hint")
-    .text("Click a character to highlight it; click its swatch to change the color.");
+    .text("Click to highlight · swatch to recolor");
+  const undoButton = header.append("button")
+    .attr("type", "button")
+    .attr("class", "history-button")
+    .attr("data-tip", "Undo the last color change on this timeline (⌘Z)")
+    .property("disabled", true)
+    .text("↩ Undo")
+    .on("click", () => onUndo());
+  const redoButton = header.append("button")
+    .attr("type", "button")
+    .attr("class", "history-button")
+    .attr("data-tip", "Redo (⇧⌘Z)")
+    .property("disabled", true)
+    .text("↪ Redo")
+    .on("click", () => onRedo());
   const clearButton = header.append("button")
     .attr("type", "button")
-    .text("Clear");
+    .attr("class", "reset-button")
+    .attr("data-tip", "Uncolor every character in this play")
+    .text("↺ Clear");
 
   const list = root.append("div").attr("class", "character-panel-list");
 
@@ -37,6 +61,7 @@ function createCharacterPanel({ container, onChange = () => {} }) {
   }
 
   clearButton.on("click", () => {
+    onBeforeChange();
     currentColors.clear();
     list.selectAll(".character-chip").each(function () {
       const chip = d3.select(this);
@@ -46,6 +71,11 @@ function createCharacterPanel({ container, onChange = () => {} }) {
   });
 
   return {
+    setHistory({ canUndo, canRedo }) {
+      undoButton.property("disabled", !canUndo);
+      redoButton.property("disabled", !canRedo);
+    },
+
     setPlay(cast, colors, title) {
       currentColors = colors;
       titleEl.text(title ? `Characters — ${title}` : "Characters");
@@ -72,6 +102,7 @@ function createCharacterPanel({ container, onChange = () => {} }) {
         applyState(chip, colors.has(c.id), suggested);
 
         const toggle = () => {
+          onBeforeChange();
           const color = picker.property("value");
           if (colors.has(c.id)) colors.delete(c.id);
           else colors.set(c.id, color);
@@ -92,12 +123,17 @@ function createCharacterPanel({ container, onChange = () => {} }) {
           }
         });
 
-        // Picking a color also highlights the character. "input" fires while dragging.
+        // Picking a color also highlights the character. "input" fires while
+        // dragging; "change" when the pick is done.
+        let dragging = false;
         picker.on("input", function () {
+          if (!dragging) onBeforeChange();
+          dragging = true;
           colors.set(c.id, this.value);
           applyState(chip, true, this.value);
           onChange();
         });
+        picker.on("change", () => { dragging = false; });
       });
     }
   };

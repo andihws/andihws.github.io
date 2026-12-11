@@ -10,7 +10,7 @@
 //   apply(stack) returns {
 //     colors:    Map<workId, Map<charId, color>>   character colors per play,
 //     rowColors: Map<workId, (row) => color|undefined>  per-speech colors that
-//                take priority over character colors (prose/verse, Viola/Cesario),
+//                take priority over character colors (Viola/Cesario),
 //     stack:     [workId] | undefined   plays to show; undefined keeps the stack
 //   }
 //
@@ -43,6 +43,8 @@ function createPresets({ paragraphsByPlay, plays }) {
   // ---- Characters by play --------------------------------------------------
 
   // Women. Everyone not listed here, in UNCLEAR_GENDER or in GROUPS is a man.
+  // Checked against each play's list of characters in the Folger editions;
+  // the women and unclear sets agree with it, and no woman is missing.
   const WOMEN = new Set([
     "olivia", "maria",                                                   // Twelfth Night
     "helena", "countess-aw", "diana", "widowflorence", "mariana",       // All's Well
@@ -51,7 +53,7 @@ function createPresets({ paragraphsByPlay, plays }) {
     "adriana", "luciana", "aemilia", "courtezan", "luce",               // Comedy of Errors
     "volumnia", "virgilia", "valeria", "gentlewoman-cor",               // Coriolanus
     "queen-cym", "lady-cym", "mother", "firstlady-cym",                 // Cymbeline
-    "gertrude", "ophelia",                                               // Hamlet
+    "gertrude", "ophelia", "playerqueen-ham",                            // Hamlet
     "portia", "calpurnia",                                               // Julius Caesar
     "regan", "goneril", "cordelia",                                      // King Lear
     "princessfrance", "rosaline-lll", "katharine-iii", "maria-lll", "jaquenetta", // Love's Labour's Lost
@@ -101,16 +103,21 @@ function createPresets({ paragraphsByPlay, plays }) {
     return "man";
   }
 
-  // Clowns and fools, read generously: licensed fools, rustic clowns, comic
-  // servants, buffoons, gulls and comic constables.
+  // Clowns and fools, read generously: licensed fools (Touchstone, Feste,
+  // Lear's Fool, Lavatch), rustic clowns and comic servants (Costard, Launce,
+  // the Dromios), buffoons, gulls and comic constables (Dogberry). Courtiers
+  // who are merely foppish, like Osric, are left out.
+  // Sources: Wikipedia, "Shakespearean fool"; nosweatshakespeare.com, "The
+  // Ultimate Guide to Shakespeare's Fools"; LitCharts and SparkNotes on the
+  // Nurse as the comic relief of Romeo and Juliet.
   const CLOWNS = {
-    "12night": ["feste", "aguecheek", "belch"],
+    "12night": ["feste", "aguecheek", "belch", "fabian-12"],
     allswell: ["clown-aw", "parolles"],
     antonycleo: ["clown-ac"],
     asyoulikeit: ["touchstone", "william-ayli", "audrey"],
     comedyerrors: ["dromiosyracuse", "dromioephesus", "pinch"],
     cymbeline: ["cloten", "firstgaoler"],
-    hamlet: ["clown1-ham", "clown2-ham", "osric"],
+    hamlet: ["clown1-ham", "clown2-ham"],     // the gravediggers, "Clowns" in the Folio
     juliuscaesar: ["secondcommoner", "firstcommoner"],
     kinglear: ["fool-kl"],
     loveslabours: ["costard", "dull", "moth", "donadriano", "holofernes", "sirnathaniel"],
@@ -131,14 +138,20 @@ function createPresets({ paragraphsByPlay, plays }) {
     winterstale: ["clown-wt", "autolycus"]
   };
 
-  // Kings, queens, princes, princesses and ruling dukes.
+  // Kings, queens, princes, princesses and ruling dukes, with their children.
+  // Checked against the Folger lists of characters: everyone they describe as
+  // king, queen, prince, duke or their child is here, and no one else.
+  // Left out: Octavius, who in Antony and Cleopatra is one of three
+  // triumvirs, not yet emperor; and Cloten, the Queen's son by an earlier
+  // husband ("Lord Cloten" in the Internet Shakespeare Editions), who is only
+  // Cymbeline's stepson.
   const ROYALS = {
     "12night": ["orsino"],
     allswell: ["kingfrance-aw", "dukeflorence"],
-    antonycleo: ["cleopatra", "octavius"],
-    asyoulikeit: ["duke-ayli", "frederick"],
+    antonycleo: ["cleopatra"],
+    asyoulikeit: ["duke-ayli", "frederick", "rosalind", "celia"],
     comedyerrors: ["solinus"],
-    cymbeline: ["cymbeline", "queen-cym", "imogen", "guiderius", "arviragus", "cloten"],
+    cymbeline: ["cymbeline", "queen-cym", "imogen", "guiderius", "arviragus"],
     hamlet: ["claudius", "gertrude", "hamlet", "hamghost", "fortinbras"],
     kinglear: ["lear", "goneril", "regan", "cordelia", "kingfrance-kl", "dukealbany", "dukecornwall", "dukeburgundy"],
     loveslabours: ["ferdinand", "princessfrance"],
@@ -149,17 +162,20 @@ function createPresets({ paragraphsByPlay, plays }) {
     muchado: ["donpedro", "donjohn"],
     othello: ["dukevenice"],
     romeojuliet: ["escalus"],
-    tempest: ["alonso", "ferdinand-tem", "prospero", "antonio-tem", "sebastian-tem"],
+    tempest: ["alonso", "ferdinand-tem", "prospero", "miranda", "antonio-tem", "sebastian-tem"],
     titus: ["saturninus", "tamora", "bassianus", "demetrius", "chiron"],
     troilus: ["priam", "hector", "troilus", "paris-tc", "cassandra", "helenus", "deiphobus", "margarelon", "helen", "agamemnon", "menelaus", "andromache"],
-    twogents: ["dukemilan"],
+    twogents: ["dukemilan", "silvia"],
     winterstale: ["leontes", "hermione", "mamillius", "perdita", "polixenes", "florizel"]
   };
 
-  // Ghosts, witches, fairies, spirits, gods and apparitions.
+  // Ghosts, witches, fairies, spirits, gods and apparitions. Caliban is
+  // included as the witch Sycorax's son, half human and half monster
+  // ("monster" appears over forty times in The Tempest; Wikipedia, Britannica).
   const SUPERNATURAL = {
     cymbeline: ["jupiter", "leonatus", "mother", "firstbrother", "secondbrother"],
     hamlet: ["hamghost"],
+    juliuscaesar: ["caesarghost"],
     asyoulikeit: ["hymen"],
     macbeth: ["1witch-mac", "2witch-mac", "3witch-mac", "hecate", "1apparition-mac", "2apparition-mac", "3apparition-mac"],
     midsummer: ["oberon", "titania", "puck", "peaseblossom", "cobweb", "mustardseed", "moth-mnd", "fairy"],
@@ -169,8 +185,10 @@ function createPresets({ paragraphsByPlay, plays }) {
   };
 
   // Romantic lovers, including married couples whose love drives the plot.
+  // Suitors who are turned down (Paris, Doctor Caius, Slender, Burgundy,
+  // William) are left out.
   const LOVERS = {
-    "12night": ["orsino", "olivia", "viola", "sebastian"],
+    "12night": ["orsino", "olivia", "viola", "sebastian", "belch", "maria"],
     allswell: ["helena", "bertram"],
     antonycleo: ["antony", "cleopatra"],
     asyoulikeit: ["rosalind", "orlando", "celia", "oliver", "silvius", "phebe", "touchstone", "audrey"],
@@ -191,10 +209,12 @@ function createPresets({ paragraphsByPlay, plays }) {
     titus: ["bassianus", "lavinia", "aaron", "tamora"],
     troilus: ["troilus", "cressida", "paris-tc", "helen", "diomedes-tc"],
     twogents: ["valentine-tg", "silvia", "proteus", "julia-tg"],
-    winterstale: ["florizel", "perdita"]
+    winterstale: ["leontes", "hermione", "florizel", "perdita"]
   };
 
-  // Choruses and prologue speakers.
+  // Choruses and prologue speakers: the sonnet Chorus of Romeo and Juliet,
+  // the armed Prologue of Troilus and Cressida, and Time, who speaks as Chorus
+  // across the sixteen-year gap in The Winter's Tale (Folger, 4.1).
   const CHORUSES = {
     romeojuliet: ["chorus-rj"],
     troilus: ["chorus-tc"],
@@ -221,7 +241,7 @@ function createPresets({ paragraphsByPlay, plays }) {
     muchado: ["hero", "claudio", "beatrice", "benedick"],
     othello: ["othello"],
     romeojuliet: ["romeo", "juliet"],
-    tamingshrew: ["petruchio"],
+    tamingshrew: ["petruchio", "katherina"],
     tempest: ["prospero"],
     timonathens: ["timon"],
     titus: ["titusandronicus"],
@@ -230,9 +250,21 @@ function createPresets({ paragraphsByPlay, plays }) {
     winterstale: ["hermione", "paulina"]
   };
 
+  // Antagonists here are the characters who work against the protagonists,
+  // not necessarily villains:
+  //  - Macbeth is his own antagonist too, but the characters who oppose him
+  //    are Macduff and Malcolm (SparkNotes, "Antagonist in Macbeth").
+  //  - Malvolio is the comic antagonist of Twelfth Night, the butt of the
+  //    subplot rather than a villain (SparkNotes, LitCharts).
+  //  - In All's Well, Bertram resists Helena; Parolles is his parasitic
+  //    follower and comic foil (Shmoop; Internet Shakespeare Editions).
+  //  - The Taming of the Shrew has no antagonist character: Katherina and
+  //    Petruchio are both protagonists (Shmoop).
+  //  - Timon's false friends are Lucullus, Lucius, Sempronius and Ventidius
+  //    (Folger, Act 3). Lucius's lines are restored in dataFixes.js.
   const ANTAGONISTS = {
     "12night": ["malvolio"],
-    allswell: ["parolles"],
+    allswell: ["bertram"],
     antonycleo: ["octavius"],
     asyoulikeit: ["frederick", "oliver"],
     coriolanus: ["sicinius", "juniusbrutus"],
@@ -240,7 +272,7 @@ function createPresets({ paragraphsByPlay, plays }) {
     hamlet: ["claudius"],
     juliuscaesar: ["antony", "octavius"],
     kinglear: ["edmund", "goneril", "regan", "dukecornwall"],
-    macbeth: ["macduff"],
+    macbeth: ["macduff", "malcolm"],
     measure: ["angelo-m4m"],
     merchantvenice: ["shylock"],
     merrywives: ["falstaff"],
@@ -248,95 +280,13 @@ function createPresets({ paragraphsByPlay, plays }) {
     muchado: ["donjohn", "borachio", "conrade"],
     othello: ["iago"],
     romeojuliet: ["tybalt"],
-    tamingshrew: ["katherina"],
     tempest: ["antonio-tem", "sebastian-tem", "caliban"],
-    timonathens: ["lucullus", "sempronius-tim", "ventidius"],
+    timonathens: ["lucullus", "lucius-tim", "sempronius-tim", "ventidius"],
     titus: ["aaron", "tamora", "saturninus"],
     troilus: ["achilles", "diomedes-tc"],
     twogents: ["proteus"],
     winterstale: ["leontes"]
   };
-
-  // ---- Prose vs verse --------------------------------------------------------
-
-  // The text does not mark prose or verse, so each speech is classified from
-  // its line breaks (checked against published prose shares per play):
-  //  - Verse lines hold about 10 syllables (12 at most) and always start with
-  //    a capital letter.
-  //  - Prose is wrapped at a fixed width, so its lines run longer (13+
-  //    syllables) and often continue mid-sentence with a lowercase word.
-  //  - Some verse lines are split by the data ("prisoner to / an emperor"),
-  //    so one lowercase line alone does not make a long speech prose.
-  // Speeches that cannot be told apart (most one-liners) take the mode of the
-  // nearest classified speech in the same scene.
-
-  function syllables(line) {
-    let n = 0;
-    (line.toLowerCase().match(/[a-z']+/g) ?? []).forEach(raw => {
-      const word = raw.replace(/^'+|'+$/g, "");
-      if (!word) return;
-      let groups = (word.match(/[aeiouy]+/g) ?? []).length;
-      if (word.endsWith("e") && !word.endsWith("le") && !word.endsWith("ee") && groups > 1) groups--;
-      n += Math.max(1, groups);
-    });
-    return n;
-  }
-
-  function lineMode(text) {
-    // Remove stage directions, including ones that span several lines.
-    const lines = String(text ?? "").trim()
-      .replace(/\[p\]/g, "\u0000")
-      .replace(/\[[^\]]*\]/g, "")
-      .split("\u0000")
-      .map(l => l.replace(/^[\s'"(\-]+/, "").trim())
-      .filter(l => /[A-Za-z]/.test(l));
-    if (!lines.length) return null;
-
-    if (lines.length === 1) return syllables(lines[0]) >= 15 ? "prose" : null;
-
-    const continued = lines.slice(1);
-    const wrapped = lines.slice(0, -1);           // every line but the last is full width
-    const lower = continued.map(l => /^[a-z]/.test(l));
-    const wrappedSyllables = wrapped.map(syllables);
-
-    if (continued.length === 1) {
-      const s = wrappedSyllables[0];
-      if (lower[0] && s >= 10) return "prose";
-      if (s >= 13) return "prose";
-      if (!lower[0] && s <= 12 && syllables(continued[0]) >= 7) return "verse";
-      return null;
-    }
-
-    const lowerShare = lower.filter(Boolean).length / continued.length;
-    const median = wrappedSyllables.slice().sort((a, b) => a - b)[Math.floor(wrappedSyllables.length / 2)];
-    return lowerShare >= 0.3 || median >= 13 ? "prose" : "verse";
-  }
-
-  let modeById = null;   // ParagraphID -> "prose" | "verse", computed on first use
-  function speechModes() {
-    if (modeById) return modeById;
-    modeById = new Map();
-    paragraphsByPlay.forEach(rows => {
-      const scenes = d3.group(rows.filter(r => normId(r.CharID) !== STAGE_DIRECTION_ID),
-                              r => `${r.Section}.${r.Chapter}`);
-      scenes.forEach(sceneRows => {
-        const modes = sceneRows.map(r => lineMode(r.PlainText));
-        // Fill gaps from the previous speech, then from the next one.
-        let last = null;
-        for (let i = 0; i < modes.length; i++) {
-          if (modes[i] === null) modes[i] = last;
-          last = modes[i];
-        }
-        last = null;
-        for (let i = modes.length - 1; i >= 0; i--) {
-          if (modes[i] === null) modes[i] = last;
-          last = modes[i];
-        }
-        sceneRows.forEach((r, i) => modeById.set(r.ParagraphID, modes[i] ?? "verse"));
-      });
-    });
-    return modeById;
-  }
 
   // ---- Builders --------------------------------------------------------------
 
@@ -390,22 +340,6 @@ function createPresets({ paragraphsByPlay, plays }) {
         rowColors: noRowColors(),
         stack: playsWith(ROYALS)
       })
-    },
-    {
-      id: "prose-verse",
-      label: "Prose vs verse",
-      legend: [{ label: "Prose", color: "#8c510a" }, { label: "Verse", color: "#7b3294" }],
-      apply: () => {
-        const modes = speechModes();
-        const rule = row => {
-          const m = modes.get(row.ParagraphID);
-          return m === "prose" ? "#8c510a" : m === "verse" ? "#7b3294" : undefined;
-        };
-        return {
-          colors: colorsFromGroups({}, () => null),
-          rowColors: new Map(allPlayIds.map(w => [w, rule]))
-        };
-      }
     },
     {
       id: "supernatural",
@@ -508,7 +442,9 @@ function createPresets({ paragraphsByPlay, plays }) {
 
   // Viola speaks as herself when shipwrecked (1.2), in her ring soliloquy
   // (2.2), and from the recognition with Sebastian ("My father had a mole
-  // upon his brow", 5.1) onward. Otherwise she is Cesario.
+  // upon his brow", 5.1) onward. Otherwise she is Cesario. The mole line opens
+  // the recognition scene in which Sebastian learns "Cesario" is his sister
+  // (Folger and Internet Shakespeare Editions texts of 5.1).
   function violaRowRule() {
     const rows = paragraphsByPlay.get("12night") ?? [];
     const mole = rows.find(r => /mole upon his brow/.test(r.PlainText));
@@ -524,6 +460,9 @@ function createPresets({ paragraphsByPlay, plays }) {
   }
 
   const PER_PLAY = {
+    // Groups follow the Folger list of characters: "Four lovers", Theseus's
+    // court, the six craftsmen, and Oberon and Titania's fairies with Robin
+    // Goodfellow (Puck).
     midsummer: [
       playGroups("midsummer", "mnd-groups", "Lovers / Athenians / Mechanicals / Fairies", [
         { label: "Lovers", palette: PINKS, ids: ["lysander", "hermia", "demetrius-mnd", "helena-mnd"] },
@@ -548,6 +487,7 @@ function createPresets({ paragraphsByPlay, plays }) {
         })
       }
     ],
+    // Families as in the Folger list of characters.
     macbeth: [
       playGroups("macbeth", "mac-families", "Families", [
         { label: "Macbeths", palette: REDS, ids: ["macbeth", "ladymacbeth"] },
@@ -558,10 +498,18 @@ function createPresets({ paragraphsByPlay, plays }) {
       ])
     ],
     romeojuliet: [
+      // Sources: the play's list of characters, in this data and in the Folger
+      // edition ("MERCUTIO, the Prince's kinsman and Romeo's friend"; "PARIS,
+      // the Prince's kinsman and Juliet's suitor").
+      // Mercutio and Paris are both the Prince's kinsmen, but each takes a
+      // side: Mercutio is Romeo's friend and dies fighting Tybalt for him;
+      // Paris is Capulet's choice of husband for Juliet. Paris's page follows
+      // him. Only the Prince, the friars, the apothecary and the Chorus stand
+      // apart from the feud.
       playGroups("romeojuliet", "rj-houses", "Capulets / Montagues / Neutral", [
-        { label: "Capulets", palette: PINKS, ids: ["capulet", "ladycapulet", "juliet", "tybalt", "nurse-rj", "capulet2", "sampson", "gregory", "peter-rj", "servant-rj", "1servant-rj", "2servant-rj"] },
-        { label: "Montagues", palette: BLUES, ids: ["montague", "ladymontague", "romeo", "benvolio", "balthasar", "abraham-rj"] },
-        { label: "Neutral", palette: YELLOWS, ids: ["escalus", "mercutio", "paris", "page-rj", "friarlaurence", "friarjohn", "apothecary", "chorus-rj"] }
+        { label: "Capulets & allies (incl. Paris)", palette: PINKS, ids: ["capulet", "ladycapulet", "juliet", "tybalt", "nurse-rj", "capulet2", "paris", "page-rj", "sampson", "gregory", "peter-rj", "servant-rj", "1servant-rj", "2servant-rj"] },
+        { label: "Montagues & allies (incl. Mercutio)", palette: BLUES, ids: ["montague", "ladymontague", "romeo", "benvolio", "mercutio", "balthasar", "abraham-rj"] },
+        { label: "Neutral (Prince, friars, apothecary, Chorus)", palette: YELLOWS, ids: ["escalus", "friarlaurence", "friarjohn", "apothecary", "chorus-rj"] }
       ])
     ]
   };

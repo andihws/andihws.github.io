@@ -164,7 +164,8 @@ function createScriptView({ playText, colorFor, loadScript, titleFor = id => id,
       speech.append("div")
         .attr("class", "script-speaker")
         .style("color", color ?? INK)
-        .text(playText.cleanSpeaker(p.CharID).name);
+        // The timeline row carries any speaker correction (see dataFixes.js).
+        .text(playText.cleanSpeaker((p.timelineRow ?? p).CharID).name);
       lines.forEach(segments => appendSegments(speech.append("div").attr("class", "script-line"), segments, false));
     });
 
